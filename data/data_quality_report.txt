@@ -1,0 +1,55 @@
+=== BEFORE CLEANING ===
+Shape: (891, 12)
+Missing values:
+Age         177
+Cabin       687
+Embarked      2
+Fully duplicated rows: 0
+Duplicate PassengerId: 0
+Duplicate Name: 0
+Duplicate Ticket (legit - families/groups share tickets): 210
+Dtypes:
+PassengerId      int64
+Survived         int64
+Pclass           int64
+Name               str
+Sex                str
+Age            float64
+SibSp            int64
+Parch            int64
+Ticket             str
+Fare           float64
+Cabin              str
+Embarked           str
+
+Whitespace fixed in 2 cell(s) (Name rows 16 and 858 had trailing spaces)
+Titles standardised (Mlle/Ms->Miss, Mme->Mrs, rare titles grouped as 'Rare')
+Embarked: 2 missing filled with mode 'S'
+Age: 177 missing filled with group median (Pclass, Sex, Title); flagged in Age_Imputed
+Cabin: 687 missing kept as 'Unknown' (too sparse to impute); Deck + Has_Cabin derived
+Fare: 15 rows with 0 fare kept (crew / free passage), flagged in Fare_Zero
+Dtypes fixed: Survived int8, Pclass ordered category, Sex/Embarked/Title/Deck category, text cols string
+
+=== AFTER CLEANING ===
+Shape: (891, 19)
+Missing values (excluding Cabin placeholder): 0
+Dtypes:
+PassengerId         int32
+Survived             int8
+Pclass           category
+Name               string
+Title            category
+Sex              category
+Age               float64
+Age_Imputed          bool
+SibSp                int8
+Parch                int8
+FamilySize           int8
+Ticket             string
+Fare              float64
+Fare_Zero            bool
+Cabin              string
+Has_Cabin            bool
+Deck             category
+Embarked         category
+Embarked_Port    category

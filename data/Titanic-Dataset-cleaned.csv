@@ -1,0 +1,892 @@
+PassengerId,Survived,Pclass,Name,Title,Sex,Age,Age_Imputed,SibSp,Parch,FamilySize,Ticket,Fare,Fare_Zero,Cabin,Has_Cabin,Deck,Embarked,Embarked_Port
+1,0,3,"Braund, Mr. Owen Harris",Mr,male,22,FALSE,1,0,2,A/5 21171,7.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+2,1,1,"Cumings, Mrs. John Bradley (Florence Briggs Thayer)",Mrs,female,38,FALSE,1,0,2,PC 17599,71.28,FALSE,C85,TRUE,C,C,Cherbourg
+3,1,3,"Heikkinen, Miss. Laina",Miss,female,26,FALSE,0,0,1,STON/O2. 3101282,7.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+4,1,1,"Futrelle, Mrs. Jacques Heath (Lily May Peel)",Mrs,female,35,FALSE,1,0,2,113803,53.1,FALSE,C123,TRUE,C,S,Southampton
+5,0,3,"Allen, Mr. William Henry",Mr,male,35,FALSE,0,0,1,373450,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+6,0,3,"Moran, Mr. James",Mr,male,26,TRUE,0,0,1,330877,8.46,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+7,0,1,"McCarthy, Mr. Timothy J",Mr,male,54,FALSE,0,0,1,17463,51.86,FALSE,E46,TRUE,E,S,Southampton
+8,0,3,"Palsson, Master. Gosta Leonard",Master,male,2,FALSE,3,1,5,349909,21.08,FALSE,Unknown,FALSE,Unknown,S,Southampton
+9,1,3,"Johnson, Mrs. Oscar W (Elisabeth Vilhelmina Berg)",Mrs,female,27,FALSE,0,2,3,347742,11.13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+10,1,2,"Nasser, Mrs. Nicholas (Adele Achem)",Mrs,female,14,FALSE,1,0,2,237736,30.07,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+11,1,3,"Sandstrom, Miss. Marguerite Rut",Miss,female,4,FALSE,1,1,3,PP 9549,16.7,FALSE,G6,TRUE,G,S,Southampton
+12,1,1,"Bonnell, Miss. Elizabeth",Miss,female,58,FALSE,0,0,1,113783,26.55,FALSE,C103,TRUE,C,S,Southampton
+13,0,3,"Saundercock, Mr. William Henry",Mr,male,20,FALSE,0,0,1,A/5. 2151,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+14,0,3,"Andersson, Mr. Anders Johan",Mr,male,39,FALSE,1,5,7,347082,31.28,FALSE,Unknown,FALSE,Unknown,S,Southampton
+15,0,3,"Vestrom, Miss. Hulda Amanda Adolfina",Miss,female,14,FALSE,0,0,1,350406,7.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+16,1,2,"Hewlett, Mrs. (Mary D Kingcome)",Mrs,female,55,FALSE,0,0,1,248706,16,FALSE,Unknown,FALSE,Unknown,S,Southampton
+17,0,3,"Rice, Master. Eugene",Master,male,2,FALSE,4,1,6,382652,29.12,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+18,1,2,"Williams, Mr. Charles Eugene",Mr,male,31,TRUE,0,0,1,244373,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+19,0,3,"Vander Planke, Mrs. Julius (Emelia Maria Vandemoortele)",Mrs,female,31,FALSE,1,0,2,345763,18,FALSE,Unknown,FALSE,Unknown,S,Southampton
+20,1,3,"Masselmani, Mrs. Fatima",Mrs,female,31,TRUE,0,0,1,2649,7.22,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+21,0,2,"Fynney, Mr. Joseph J",Mr,male,35,FALSE,0,0,1,239865,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+22,1,2,"Beesley, Mr. Lawrence",Mr,male,34,FALSE,0,0,1,248698,13,FALSE,D56,TRUE,D,S,Southampton
+23,1,3,"McGowan, Miss. Anna ""Annie""",Miss,female,15,FALSE,0,0,1,330923,8.03,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+24,1,1,"Sloper, Mr. William Thompson",Mr,male,28,FALSE,0,0,1,113788,35.5,FALSE,A6,TRUE,A,S,Southampton
+25,0,3,"Palsson, Miss. Torborg Danira",Miss,female,8,FALSE,3,1,5,349909,21.08,FALSE,Unknown,FALSE,Unknown,S,Southampton
+26,1,3,"Asplund, Mrs. Carl Oscar (Selma Augusta Emilia Johansson)",Mrs,female,38,FALSE,1,5,7,347077,31.39,FALSE,Unknown,FALSE,Unknown,S,Southampton
+27,0,3,"Emir, Mr. Farred Chehab",Mr,male,26,TRUE,0,0,1,2631,7.22,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+28,0,1,"Fortune, Mr. Charles Alexander",Mr,male,19,FALSE,3,2,6,19950,263,FALSE,C23 C25 C27,TRUE,C,S,Southampton
+29,1,3,"O'Dwyer, Miss. Ellen ""Nellie""",Miss,female,18,TRUE,0,0,1,330959,7.88,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+30,0,3,"Todoroff, Mr. Lalio",Mr,male,26,TRUE,0,0,1,349216,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+31,0,1,"Uruchurtu, Don. Manuel E",Rare,male,40,FALSE,0,0,1,PC 17601,27.72,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+32,1,1,"Spencer, Mrs. William Augustus (Marie Eugenie)",Mrs,female,40,TRUE,1,0,2,PC 17569,146.52,FALSE,B78,TRUE,B,C,Cherbourg
+33,1,3,"Glynn, Miss. Mary Agatha",Miss,female,18,TRUE,0,0,1,335677,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+34,0,2,"Wheadon, Mr. Edward H",Mr,male,66,FALSE,0,0,1,C.A. 24579,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+35,0,1,"Meyer, Mr. Edgar Joseph",Mr,male,28,FALSE,1,0,2,PC 17604,82.17,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+36,0,1,"Holverson, Mr. Alexander Oskar",Mr,male,42,FALSE,1,0,2,113789,52,FALSE,Unknown,FALSE,Unknown,S,Southampton
+37,1,3,"Mamee, Mr. Hanna",Mr,male,26,TRUE,0,0,1,2677,7.23,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+38,0,3,"Cann, Mr. Ernest Charles",Mr,male,21,FALSE,0,0,1,A./5. 2152,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+39,0,3,"Vander Planke, Miss. Augusta Maria",Miss,female,18,FALSE,2,0,3,345764,18,FALSE,Unknown,FALSE,Unknown,S,Southampton
+40,1,3,"Nicola-Yarred, Miss. Jamila",Miss,female,14,FALSE,1,0,2,2651,11.24,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+41,0,3,"Ahlin, Mrs. Johan (Johanna Persdotter Larsson)",Mrs,female,40,FALSE,1,0,2,7546,9.48,FALSE,Unknown,FALSE,Unknown,S,Southampton
+42,0,2,"Turpin, Mrs. William John Robert (Dorothy Ann Wonnacott)",Mrs,female,27,FALSE,1,0,2,11668,21,FALSE,Unknown,FALSE,Unknown,S,Southampton
+43,0,3,"Kraeff, Mr. Theodor",Mr,male,26,TRUE,0,0,1,349253,7.9,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+44,1,2,"Laroche, Miss. Simonne Marie Anne Andree",Miss,female,3,FALSE,1,2,4,SC/Paris 2123,41.58,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+45,1,3,"Devaney, Miss. Margaret Delia",Miss,female,19,FALSE,0,0,1,330958,7.88,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+46,0,3,"Rogers, Mr. William John",Mr,male,26,TRUE,0,0,1,S.C./A.4. 23567,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+47,0,3,"Lennon, Mr. Denis",Mr,male,26,TRUE,1,0,2,370371,15.5,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+48,1,3,"O'Driscoll, Miss. Bridget",Miss,female,18,TRUE,0,0,1,14311,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+49,0,3,"Samaan, Mr. Youssef",Mr,male,26,TRUE,2,0,3,2662,21.68,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+50,0,3,"Arnold-Franchi, Mrs. Josef (Josefine Franchi)",Mrs,female,18,FALSE,1,0,2,349237,17.8,FALSE,Unknown,FALSE,Unknown,S,Southampton
+51,0,3,"Panula, Master. Juha Niilo",Master,male,7,FALSE,4,1,6,3101295,39.69,FALSE,Unknown,FALSE,Unknown,S,Southampton
+52,0,3,"Nosworthy, Mr. Richard Cater",Mr,male,21,FALSE,0,0,1,A/4. 39886,7.8,FALSE,Unknown,FALSE,Unknown,S,Southampton
+53,1,1,"Harper, Mrs. Henry Sleeper (Myna Haxtun)",Mrs,female,49,FALSE,1,0,2,PC 17572,76.73,FALSE,D33,TRUE,D,C,Cherbourg
+54,1,2,"Faunthorpe, Mrs. Lizzie (Elizabeth Anne Wilkinson)",Mrs,female,29,FALSE,1,0,2,2926,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+55,0,1,"Ostby, Mr. Engelhart Cornelius",Mr,male,65,FALSE,0,1,2,113509,61.98,FALSE,B30,TRUE,B,C,Cherbourg
+56,1,1,"Woolner, Mr. Hugh",Mr,male,40,TRUE,0,0,1,19947,35.5,FALSE,C52,TRUE,C,S,Southampton
+57,1,2,"Rugg, Miss. Emily",Miss,female,21,FALSE,0,0,1,C.A. 31026,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+58,0,3,"Novel, Mr. Mansouer",Mr,male,28.5,FALSE,0,0,1,2697,7.23,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+59,1,2,"West, Miss. Constance Mirium",Miss,female,5,FALSE,1,2,4,C.A. 34651,27.75,FALSE,Unknown,FALSE,Unknown,S,Southampton
+60,0,3,"Goodwin, Master. William Frederick",Master,male,11,FALSE,5,2,8,CA 2144,46.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+61,0,3,"Sirayanian, Mr. Orsen",Mr,male,22,FALSE,0,0,1,2669,7.23,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+62,1,1,"Icard, Miss. Amelie",Miss,female,38,FALSE,0,0,1,113572,80,FALSE,B28,TRUE,B,S,Southampton
+63,0,1,"Harris, Mr. Henry Birkhardt",Mr,male,45,FALSE,1,0,2,36973,83.48,FALSE,C83,TRUE,C,S,Southampton
+64,0,3,"Skoog, Master. Harald",Master,male,4,FALSE,3,2,6,347088,27.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+65,0,1,"Stewart, Mr. Albert A",Mr,male,40,TRUE,0,0,1,PC 17605,27.72,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+66,1,3,"Moubarek, Master. Gerios",Master,male,4,TRUE,1,1,3,2661,15.25,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+67,1,2,"Nye, Mrs. (Elizabeth Ramell)",Mrs,female,29,FALSE,0,0,1,C.A. 29395,10.5,FALSE,F33,TRUE,F,S,Southampton
+68,0,3,"Crease, Mr. Ernest James",Mr,male,19,FALSE,0,0,1,S.P. 3464,8.16,FALSE,Unknown,FALSE,Unknown,S,Southampton
+69,1,3,"Andersson, Miss. Erna Alexandra",Miss,female,17,FALSE,4,2,7,3101281,7.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+70,0,3,"Kink, Mr. Vincenz",Mr,male,26,FALSE,2,0,3,315151,8.66,FALSE,Unknown,FALSE,Unknown,S,Southampton
+71,0,2,"Jenkin, Mr. Stephen Curnow",Mr,male,32,FALSE,0,0,1,C.A. 33111,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+72,0,3,"Goodwin, Miss. Lillian Amy",Miss,female,16,FALSE,5,2,8,CA 2144,46.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+73,0,2,"Hood, Mr. Ambrose Jr",Mr,male,21,FALSE,0,0,1,S.O.C. 14879,73.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+74,0,3,"Chronopoulos, Mr. Apostolos",Mr,male,26,FALSE,1,0,2,2680,14.45,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+75,1,3,"Bing, Mr. Lee",Mr,male,32,FALSE,0,0,1,1601,56.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+76,0,3,"Moen, Mr. Sigurd Hansen",Mr,male,25,FALSE,0,0,1,348123,7.65,FALSE,F G73,TRUE,F,S,Southampton
+77,0,3,"Staneff, Mr. Ivan",Mr,male,26,TRUE,0,0,1,349208,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+78,0,3,"Moutal, Mr. Rahamin Haim",Mr,male,26,TRUE,0,0,1,374746,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+79,1,2,"Caldwell, Master. Alden Gates",Master,male,0.83,FALSE,0,2,3,248738,29,FALSE,Unknown,FALSE,Unknown,S,Southampton
+80,1,3,"Dowdell, Miss. Elizabeth",Miss,female,30,FALSE,0,0,1,364516,12.48,FALSE,Unknown,FALSE,Unknown,S,Southampton
+81,0,3,"Waelens, Mr. Achille",Mr,male,22,FALSE,0,0,1,345767,9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+82,1,3,"Sheerlinck, Mr. Jan Baptist",Mr,male,29,FALSE,0,0,1,345779,9.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+83,1,3,"McDermott, Miss. Brigdet Delia",Miss,female,18,TRUE,0,0,1,330932,7.79,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+84,0,1,"Carrau, Mr. Francisco M",Mr,male,28,FALSE,0,0,1,113059,47.1,FALSE,Unknown,FALSE,Unknown,S,Southampton
+85,1,2,"Ilett, Miss. Bertha",Miss,female,17,FALSE,0,0,1,SO/C 14885,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+86,1,3,"Backstrom, Mrs. Karl Alfred (Maria Mathilda Gustafsson)",Mrs,female,33,FALSE,3,0,4,3101278,15.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+87,0,3,"Ford, Mr. William Neal",Mr,male,16,FALSE,1,3,5,W./C. 6608,34.38,FALSE,Unknown,FALSE,Unknown,S,Southampton
+88,0,3,"Slocovski, Mr. Selman Francis",Mr,male,26,TRUE,0,0,1,SOTON/OQ 392086,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+89,1,1,"Fortune, Miss. Mabel Helen",Miss,female,23,FALSE,3,2,6,19950,263,FALSE,C23 C25 C27,TRUE,C,S,Southampton
+90,0,3,"Celotti, Mr. Francesco",Mr,male,24,FALSE,0,0,1,343275,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+91,0,3,"Christmann, Mr. Emil",Mr,male,29,FALSE,0,0,1,343276,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+92,0,3,"Andreasson, Mr. Paul Edvin",Mr,male,20,FALSE,0,0,1,347466,7.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+93,0,1,"Chaffee, Mr. Herbert Fuller",Mr,male,46,FALSE,1,0,2,W.E.P. 5734,61.18,FALSE,E31,TRUE,E,S,Southampton
+94,0,3,"Dean, Mr. Bertram Frank",Mr,male,26,FALSE,1,2,4,C.A. 2315,20.58,FALSE,Unknown,FALSE,Unknown,S,Southampton
+95,0,3,"Coxon, Mr. Daniel",Mr,male,59,FALSE,0,0,1,364500,7.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+96,0,3,"Shorney, Mr. Charles Joseph",Mr,male,26,TRUE,0,0,1,374910,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+97,0,1,"Goldschmidt, Mr. George B",Mr,male,71,FALSE,0,0,1,PC 17754,34.65,FALSE,A5,TRUE,A,C,Cherbourg
+98,1,1,"Greenfield, Mr. William Bertram",Mr,male,23,FALSE,0,1,2,PC 17759,63.36,FALSE,D10 D12,TRUE,D,C,Cherbourg
+99,1,2,"Doling, Mrs. John T (Ada Julia Bone)",Mrs,female,34,FALSE,0,1,2,231919,23,FALSE,Unknown,FALSE,Unknown,S,Southampton
+100,0,2,"Kantor, Mr. Sinai",Mr,male,34,FALSE,1,0,2,244367,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+101,0,3,"Petranec, Miss. Matilda",Miss,female,28,FALSE,0,0,1,349245,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+102,0,3,"Petroff, Mr. Pastcho (""Pentcho"")",Mr,male,26,TRUE,0,0,1,349215,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+103,0,1,"White, Mr. Richard Frasar",Mr,male,21,FALSE,0,1,2,35281,77.29,FALSE,D26,TRUE,D,S,Southampton
+104,0,3,"Johansson, Mr. Gustaf Joel",Mr,male,33,FALSE,0,0,1,7540,8.65,FALSE,Unknown,FALSE,Unknown,S,Southampton
+105,0,3,"Gustafsson, Mr. Anders Vilhelm",Mr,male,37,FALSE,2,0,3,3101276,7.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+106,0,3,"Mionoff, Mr. Stoytcho",Mr,male,28,FALSE,0,0,1,349207,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+107,1,3,"Salkjelsvik, Miss. Anna Kristine",Miss,female,21,FALSE,0,0,1,343120,7.65,FALSE,Unknown,FALSE,Unknown,S,Southampton
+108,1,3,"Moss, Mr. Albert Johan",Mr,male,26,TRUE,0,0,1,312991,7.78,FALSE,Unknown,FALSE,Unknown,S,Southampton
+109,0,3,"Rekic, Mr. Tido",Mr,male,38,FALSE,0,0,1,349249,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+110,1,3,"Moran, Miss. Bertha",Miss,female,18,TRUE,1,0,2,371110,24.15,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+111,0,1,"Porter, Mr. Walter Chamberlain",Mr,male,47,FALSE,0,0,1,110465,52,FALSE,C110,TRUE,C,S,Southampton
+112,0,3,"Zabour, Miss. Hileni",Miss,female,14.5,FALSE,1,0,2,2665,14.45,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+113,0,3,"Barton, Mr. David John",Mr,male,22,FALSE,0,0,1,324669,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+114,0,3,"Jussila, Miss. Katriina",Miss,female,20,FALSE,1,0,2,4136,9.82,FALSE,Unknown,FALSE,Unknown,S,Southampton
+115,0,3,"Attalah, Miss. Malake",Miss,female,17,FALSE,0,0,1,2627,14.46,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+116,0,3,"Pekoniemi, Mr. Edvard",Mr,male,21,FALSE,0,0,1,STON/O 2. 3101294,7.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+117,0,3,"Connors, Mr. Patrick",Mr,male,70.5,FALSE,0,0,1,370369,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+118,0,2,"Turpin, Mr. William John Robert",Mr,male,29,FALSE,1,0,2,11668,21,FALSE,Unknown,FALSE,Unknown,S,Southampton
+119,0,1,"Baxter, Mr. Quigg Edmond",Mr,male,24,FALSE,0,1,2,PC 17558,247.52,FALSE,B58 B60,TRUE,B,C,Cherbourg
+120,0,3,"Andersson, Miss. Ellis Anna Maria",Miss,female,2,FALSE,4,2,7,347082,31.28,FALSE,Unknown,FALSE,Unknown,S,Southampton
+121,0,2,"Hickman, Mr. Stanley George",Mr,male,21,FALSE,2,0,3,S.O.C. 14879,73.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+122,0,3,"Moore, Mr. Leonard Charles",Mr,male,26,TRUE,0,0,1,A4. 54510,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+123,0,2,"Nasser, Mr. Nicholas",Mr,male,32.5,FALSE,1,0,2,237736,30.07,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+124,1,2,"Webber, Miss. Susan",Miss,female,32.5,FALSE,0,0,1,27267,13,FALSE,E101,TRUE,E,S,Southampton
+125,0,1,"White, Mr. Percival Wayland",Mr,male,54,FALSE,0,1,2,35281,77.29,FALSE,D26,TRUE,D,S,Southampton
+126,1,3,"Nicola-Yarred, Master. Elias",Master,male,12,FALSE,1,0,2,2651,11.24,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+127,0,3,"McMahon, Mr. Martin",Mr,male,26,TRUE,0,0,1,370372,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+128,1,3,"Madsen, Mr. Fridtjof Arne",Mr,male,24,FALSE,0,0,1,C 17369,7.14,FALSE,Unknown,FALSE,Unknown,S,Southampton
+129,1,3,"Peter, Miss. Anna",Miss,female,18,TRUE,1,1,3,2668,22.36,FALSE,F E69,TRUE,F,C,Cherbourg
+130,0,3,"Ekstrom, Mr. Johan",Mr,male,45,FALSE,0,0,1,347061,6.98,FALSE,Unknown,FALSE,Unknown,S,Southampton
+131,0,3,"Drazenoic, Mr. Jozef",Mr,male,33,FALSE,0,0,1,349241,7.9,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+132,0,3,"Coelho, Mr. Domingos Fernandeo",Mr,male,20,FALSE,0,0,1,SOTON/O.Q. 3101307,7.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+133,0,3,"Robins, Mrs. Alexander A (Grace Charity Laury)",Mrs,female,47,FALSE,1,0,2,A/5. 3337,14.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+134,1,2,"Weisz, Mrs. Leopold (Mathilde Francoise Pede)",Mrs,female,29,FALSE,1,0,2,228414,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+135,0,2,"Sobey, Mr. Samuel James Hayden",Mr,male,25,FALSE,0,0,1,C.A. 29178,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+136,0,2,"Richard, Mr. Emile",Mr,male,23,FALSE,0,0,1,SC/PARIS 2133,15.05,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+137,1,1,"Newsom, Miss. Helen Monypeny",Miss,female,19,FALSE,0,2,3,11752,26.28,FALSE,D47,TRUE,D,S,Southampton
+138,0,1,"Futrelle, Mr. Jacques Heath",Mr,male,37,FALSE,1,0,2,113803,53.1,FALSE,C123,TRUE,C,S,Southampton
+139,0,3,"Osen, Mr. Olaf Elon",Mr,male,16,FALSE,0,0,1,7534,9.22,FALSE,Unknown,FALSE,Unknown,S,Southampton
+140,0,1,"Giglio, Mr. Victor",Mr,male,24,FALSE,0,0,1,PC 17593,79.2,FALSE,B86,TRUE,B,C,Cherbourg
+141,0,3,"Boulos, Mrs. Joseph (Sultana)",Mrs,female,31,TRUE,0,2,3,2678,15.25,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+142,1,3,"Nysten, Miss. Anna Sofia",Miss,female,22,FALSE,0,0,1,347081,7.75,FALSE,Unknown,FALSE,Unknown,S,Southampton
+143,1,3,"Hakkarainen, Mrs. Pekka Pietari (Elin Matilda Dolck)",Mrs,female,24,FALSE,1,0,2,STON/O2. 3101279,15.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+144,0,3,"Burke, Mr. Jeremiah",Mr,male,19,FALSE,0,0,1,365222,6.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+145,0,2,"Andrew, Mr. Edgardo Samuel",Mr,male,18,FALSE,0,0,1,231945,11.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+146,0,2,"Nicholls, Mr. Joseph Charles",Mr,male,19,FALSE,1,1,3,C.A. 33112,36.75,FALSE,Unknown,FALSE,Unknown,S,Southampton
+147,1,3,"Andersson, Mr. August Edvard (""Wennerstrom"")",Mr,male,27,FALSE,0,0,1,350043,7.8,FALSE,Unknown,FALSE,Unknown,S,Southampton
+148,0,3,"Ford, Miss. Robina Maggie ""Ruby""",Miss,female,9,FALSE,2,2,5,W./C. 6608,34.38,FALSE,Unknown,FALSE,Unknown,S,Southampton
+149,0,2,"Navratil, Mr. Michel (""Louis M Hoffman"")",Mr,male,36.5,FALSE,0,2,3,230080,26,FALSE,F2,TRUE,F,S,Southampton
+150,0,2,"Byles, Rev. Thomas Roussel Davids",Rare,male,42,FALSE,0,0,1,244310,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+151,0,2,"Bateman, Rev. Robert James",Rare,male,51,FALSE,0,0,1,S.O.P. 1166,12.52,FALSE,Unknown,FALSE,Unknown,S,Southampton
+152,1,1,"Pears, Mrs. Thomas (Edith Wearne)",Mrs,female,22,FALSE,1,0,2,113776,66.6,FALSE,C2,TRUE,C,S,Southampton
+153,0,3,"Meo, Mr. Alfonzo",Mr,male,55.5,FALSE,0,0,1,A.5. 11206,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+154,0,3,"van Billiard, Mr. Austin Blyler",Mr,male,40.5,FALSE,0,2,3,A/5. 851,14.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+155,0,3,"Olsen, Mr. Ole Martin",Mr,male,26,TRUE,0,0,1,Fa 265302,7.31,FALSE,Unknown,FALSE,Unknown,S,Southampton
+156,0,1,"Williams, Mr. Charles Duane",Mr,male,51,FALSE,0,1,2,PC 17597,61.38,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+157,1,3,"Gilnagh, Miss. Katherine ""Katie""",Miss,female,16,FALSE,0,0,1,35851,7.73,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+158,0,3,"Corn, Mr. Harry",Mr,male,30,FALSE,0,0,1,SOTON/OQ 392090,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+159,0,3,"Smiljanic, Mr. Mile",Mr,male,26,TRUE,0,0,1,315037,8.66,FALSE,Unknown,FALSE,Unknown,S,Southampton
+160,0,3,"Sage, Master. Thomas Henry",Master,male,4,TRUE,8,2,11,CA. 2343,69.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+161,0,3,"Cribb, Mr. John Hatfield",Mr,male,44,FALSE,0,1,2,371362,16.1,FALSE,Unknown,FALSE,Unknown,S,Southampton
+162,1,2,"Watt, Mrs. James (Elizabeth ""Bessie"" Inglis Milne)",Mrs,female,40,FALSE,0,0,1,C.A. 33595,15.75,FALSE,Unknown,FALSE,Unknown,S,Southampton
+163,0,3,"Bengtsson, Mr. John Viktor",Mr,male,26,FALSE,0,0,1,347068,7.78,FALSE,Unknown,FALSE,Unknown,S,Southampton
+164,0,3,"Calic, Mr. Jovo",Mr,male,17,FALSE,0,0,1,315093,8.66,FALSE,Unknown,FALSE,Unknown,S,Southampton
+165,0,3,"Panula, Master. Eino Viljami",Master,male,1,FALSE,4,1,6,3101295,39.69,FALSE,Unknown,FALSE,Unknown,S,Southampton
+166,1,3,"Goldsmith, Master. Frank John William ""Frankie""",Master,male,9,FALSE,0,2,3,363291,20.52,FALSE,Unknown,FALSE,Unknown,S,Southampton
+167,1,1,"Chibnall, Mrs. (Edith Martha Bowerman)",Mrs,female,40,TRUE,0,1,2,113505,55,FALSE,E33,TRUE,E,S,Southampton
+168,0,3,"Skoog, Mrs. William (Anna Bernhardina Karlsson)",Mrs,female,45,FALSE,1,4,6,347088,27.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+169,0,1,"Baumann, Mr. John D",Mr,male,40,TRUE,0,0,1,PC 17318,25.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+170,0,3,"Ling, Mr. Lee",Mr,male,28,FALSE,0,0,1,1601,56.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+171,0,1,"Van der hoef, Mr. Wyckoff",Mr,male,61,FALSE,0,0,1,111240,33.5,FALSE,B19,TRUE,B,S,Southampton
+172,0,3,"Rice, Master. Arthur",Master,male,4,FALSE,4,1,6,382652,29.12,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+173,1,3,"Johnson, Miss. Eleanor Ileen",Miss,female,1,FALSE,1,1,3,347742,11.13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+174,0,3,"Sivola, Mr. Antti Wilhelm",Mr,male,21,FALSE,0,0,1,STON/O 2. 3101280,7.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+175,0,1,"Smith, Mr. James Clinch",Mr,male,56,FALSE,0,0,1,17764,30.7,FALSE,A7,TRUE,A,C,Cherbourg
+176,0,3,"Klasen, Mr. Klas Albin",Mr,male,18,FALSE,1,1,3,350404,7.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+177,0,3,"Lefebre, Master. Henry Forbes",Master,male,4,TRUE,3,1,5,4133,25.47,FALSE,Unknown,FALSE,Unknown,S,Southampton
+178,0,1,"Isham, Miss. Ann Elizabeth",Miss,female,50,FALSE,0,0,1,PC 17595,28.71,FALSE,C49,TRUE,C,C,Cherbourg
+179,0,2,"Hale, Mr. Reginald",Mr,male,30,FALSE,0,0,1,250653,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+180,0,3,"Leonard, Mr. Lionel",Mr,male,36,FALSE,0,0,1,LINE,0,TRUE,Unknown,FALSE,Unknown,S,Southampton
+181,0,3,"Sage, Miss. Constance Gladys",Miss,female,18,TRUE,8,2,11,CA. 2343,69.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+182,0,2,"Pernot, Mr. Rene",Mr,male,31,TRUE,0,0,1,SC/PARIS 2131,15.05,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+183,0,3,"Asplund, Master. Clarence Gustaf Hugo",Master,male,9,FALSE,4,2,7,347077,31.39,FALSE,Unknown,FALSE,Unknown,S,Southampton
+184,1,2,"Becker, Master. Richard F",Master,male,1,FALSE,2,1,4,230136,39,FALSE,F4,TRUE,F,S,Southampton
+185,1,3,"Kink-Heilmann, Miss. Luise Gretchen",Miss,female,4,FALSE,0,2,3,315153,22.02,FALSE,Unknown,FALSE,Unknown,S,Southampton
+186,0,1,"Rood, Mr. Hugh Roscoe",Mr,male,40,TRUE,0,0,1,113767,50,FALSE,A32,TRUE,A,S,Southampton
+187,1,3,"O'Brien, Mrs. Thomas (Johanna ""Hannah"" Godfrey)",Mrs,female,31,TRUE,1,0,2,370365,15.5,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+188,1,1,"Romaine, Mr. Charles Hallace (""Mr C Rolmane"")",Mr,male,45,FALSE,0,0,1,111428,26.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+189,0,3,"Bourke, Mr. John",Mr,male,40,FALSE,1,1,3,364849,15.5,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+190,0,3,"Turcin, Mr. Stjepan",Mr,male,36,FALSE,0,0,1,349247,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+191,1,2,"Pinsky, Mrs. (Rosa)",Mrs,female,32,FALSE,0,0,1,234604,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+192,0,2,"Carbines, Mr. William",Mr,male,19,FALSE,0,0,1,28424,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+193,1,3,"Andersen-Jensen, Miss. Carla Christine Nielsine",Miss,female,19,FALSE,1,0,2,350046,7.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+194,1,2,"Navratil, Master. Michel M",Master,male,3,FALSE,1,1,3,230080,26,FALSE,F2,TRUE,F,S,Southampton
+195,1,1,"Brown, Mrs. James Joseph (Margaret Tobin)",Mrs,female,44,FALSE,0,0,1,PC 17610,27.72,FALSE,B4,TRUE,B,C,Cherbourg
+196,1,1,"Lurette, Miss. Elise",Miss,female,58,FALSE,0,0,1,PC 17569,146.52,FALSE,B80,TRUE,B,C,Cherbourg
+197,0,3,"Mernagh, Mr. Robert",Mr,male,26,TRUE,0,0,1,368703,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+198,0,3,"Olsen, Mr. Karl Siegwart Andreas",Mr,male,42,FALSE,0,1,2,4579,8.4,FALSE,Unknown,FALSE,Unknown,S,Southampton
+199,1,3,"Madigan, Miss. Margaret ""Maggie""",Miss,female,18,TRUE,0,0,1,370370,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+200,0,2,"Yrois, Miss. Henriette (""Mrs Harbeck"")",Miss,female,24,FALSE,0,0,1,248747,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+201,0,3,"Vande Walle, Mr. Nestor Cyriel",Mr,male,28,FALSE,0,0,1,345770,9.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+202,0,3,"Sage, Mr. Frederick",Mr,male,26,TRUE,8,2,11,CA. 2343,69.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+203,0,3,"Johanson, Mr. Jakob Alfred",Mr,male,34,FALSE,0,0,1,3101264,6.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+204,0,3,"Youseff, Mr. Gerious",Mr,male,45.5,FALSE,0,0,1,2628,7.22,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+205,1,3,"Cohen, Mr. Gurshon ""Gus""",Mr,male,18,FALSE,0,0,1,A/5 3540,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+206,0,3,"Strom, Miss. Telma Matilda",Miss,female,2,FALSE,0,1,2,347054,10.46,FALSE,G6,TRUE,G,S,Southampton
+207,0,3,"Backstrom, Mr. Karl Alfred",Mr,male,32,FALSE,1,0,2,3101278,15.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+208,1,3,"Albimona, Mr. Nassef Cassem",Mr,male,26,FALSE,0,0,1,2699,18.79,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+209,1,3,"Carr, Miss. Helen ""Ellen""",Miss,female,16,FALSE,0,0,1,367231,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+210,1,1,"Blank, Mr. Henry",Mr,male,40,FALSE,0,0,1,112277,31,FALSE,A31,TRUE,A,C,Cherbourg
+211,0,3,"Ali, Mr. Ahmed",Mr,male,24,FALSE,0,0,1,SOTON/O.Q. 3101311,7.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+212,1,2,"Cameron, Miss. Clear Annie",Miss,female,35,FALSE,0,0,1,F.C.C. 13528,21,FALSE,Unknown,FALSE,Unknown,S,Southampton
+213,0,3,"Perkin, Mr. John Henry",Mr,male,22,FALSE,0,0,1,A/5 21174,7.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+214,0,2,"Givard, Mr. Hans Kristensen",Mr,male,30,FALSE,0,0,1,250646,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+215,0,3,"Kiernan, Mr. Philip",Mr,male,26,TRUE,1,0,2,367229,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+216,1,1,"Newell, Miss. Madeleine",Miss,female,31,FALSE,1,0,2,35273,113.28,FALSE,D36,TRUE,D,C,Cherbourg
+217,1,3,"Honkanen, Miss. Eliina",Miss,female,27,FALSE,0,0,1,STON/O2. 3101283,7.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+218,0,2,"Jacobsohn, Mr. Sidney Samuel",Mr,male,42,FALSE,1,0,2,243847,27,FALSE,Unknown,FALSE,Unknown,S,Southampton
+219,1,1,"Bazzani, Miss. Albina",Miss,female,32,FALSE,0,0,1,11813,76.29,FALSE,D15,TRUE,D,C,Cherbourg
+220,0,2,"Harris, Mr. Walter",Mr,male,30,FALSE,0,0,1,W/C 14208,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+221,1,3,"Sunderland, Mr. Victor Francis",Mr,male,16,FALSE,0,0,1,SOTON/OQ 392089,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+222,0,2,"Bracken, Mr. James H",Mr,male,27,FALSE,0,0,1,220367,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+223,0,3,"Green, Mr. George Henry",Mr,male,51,FALSE,0,0,1,21440,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+224,0,3,"Nenkoff, Mr. Christo",Mr,male,26,TRUE,0,0,1,349234,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+225,1,1,"Hoyt, Mr. Frederick Maxfield",Mr,male,38,FALSE,1,0,2,19943,90,FALSE,C93,TRUE,C,S,Southampton
+226,0,3,"Berglund, Mr. Karl Ivar Sven",Mr,male,22,FALSE,0,0,1,PP 4348,9.35,FALSE,Unknown,FALSE,Unknown,S,Southampton
+227,1,2,"Mellors, Mr. William John",Mr,male,19,FALSE,0,0,1,SW/PP 751,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+228,0,3,"Lovell, Mr. John Hall (""Henry"")",Mr,male,20.5,FALSE,0,0,1,A/5 21173,7.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+229,0,2,"Fahlstrom, Mr. Arne Jonas",Mr,male,18,FALSE,0,0,1,236171,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+230,0,3,"Lefebre, Miss. Mathilde",Miss,female,18,TRUE,3,1,5,4133,25.47,FALSE,Unknown,FALSE,Unknown,S,Southampton
+231,1,1,"Harris, Mrs. Henry Birkhardt (Irene Wallach)",Mrs,female,35,FALSE,1,0,2,36973,83.48,FALSE,C83,TRUE,C,S,Southampton
+232,0,3,"Larsson, Mr. Bengt Edvin",Mr,male,29,FALSE,0,0,1,347067,7.78,FALSE,Unknown,FALSE,Unknown,S,Southampton
+233,0,2,"Sjostedt, Mr. Ernst Adolf",Mr,male,59,FALSE,0,0,1,237442,13.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+234,1,3,"Asplund, Miss. Lillian Gertrud",Miss,female,5,FALSE,4,2,7,347077,31.39,FALSE,Unknown,FALSE,Unknown,S,Southampton
+235,0,2,"Leyson, Mr. Robert William Norman",Mr,male,24,FALSE,0,0,1,C.A. 29566,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+236,0,3,"Harknett, Miss. Alice Phoebe",Miss,female,18,TRUE,0,0,1,W./C. 6609,7.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+237,0,2,"Hold, Mr. Stephen",Mr,male,44,FALSE,1,0,2,26707,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+238,1,2,"Collyer, Miss. Marjorie ""Lottie""",Miss,female,8,FALSE,0,2,3,C.A. 31921,26.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+239,0,2,"Pengelly, Mr. Frederick William",Mr,male,19,FALSE,0,0,1,28665,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+240,0,2,"Hunt, Mr. George Henry",Mr,male,33,FALSE,0,0,1,SCO/W 1585,12.28,FALSE,Unknown,FALSE,Unknown,S,Southampton
+241,0,3,"Zabour, Miss. Thamine",Miss,female,18,TRUE,1,0,2,2665,14.45,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+242,1,3,"Murphy, Miss. Katherine ""Kate""",Miss,female,18,TRUE,1,0,2,367230,15.5,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+243,0,2,"Coleridge, Mr. Reginald Charles",Mr,male,29,FALSE,0,0,1,W./C. 14263,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+244,0,3,"Maenpaa, Mr. Matti Alexanteri",Mr,male,22,FALSE,0,0,1,STON/O 2. 3101275,7.12,FALSE,Unknown,FALSE,Unknown,S,Southampton
+245,0,3,"Attalah, Mr. Sleiman",Mr,male,30,FALSE,0,0,1,2694,7.22,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+246,0,1,"Minahan, Dr. William Edward",Rare,male,44,FALSE,2,0,3,19928,90,FALSE,C78,TRUE,C,Q,Queenstown
+247,0,3,"Lindahl, Miss. Agda Thorilda Viktoria",Miss,female,25,FALSE,0,0,1,347071,7.78,FALSE,Unknown,FALSE,Unknown,S,Southampton
+248,1,2,"Hamalainen, Mrs. William (Anna)",Mrs,female,24,FALSE,0,2,3,250649,14.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+249,1,1,"Beckwith, Mr. Richard Leonard",Mr,male,37,FALSE,1,1,3,11751,52.55,FALSE,D35,TRUE,D,S,Southampton
+250,0,2,"Carter, Rev. Ernest Courtenay",Rare,male,54,FALSE,1,0,2,244252,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+251,0,3,"Reed, Mr. James George",Mr,male,26,TRUE,0,0,1,362316,7.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+252,0,3,"Strom, Mrs. Wilhelm (Elna Matilda Persson)",Mrs,female,29,FALSE,1,1,3,347054,10.46,FALSE,G6,TRUE,G,S,Southampton
+253,0,1,"Stead, Mr. William Thomas",Mr,male,62,FALSE,0,0,1,113514,26.55,FALSE,C87,TRUE,C,S,Southampton
+254,0,3,"Lobb, Mr. William Arthur",Mr,male,30,FALSE,1,0,2,A/5. 3336,16.1,FALSE,Unknown,FALSE,Unknown,S,Southampton
+255,0,3,"Rosblom, Mrs. Viktor (Helena Wilhelmina)",Mrs,female,41,FALSE,0,2,3,370129,20.21,FALSE,Unknown,FALSE,Unknown,S,Southampton
+256,1,3,"Touma, Mrs. Darwis (Hanne Youssef Razi)",Mrs,female,29,FALSE,0,2,3,2650,15.25,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+257,1,1,"Thorne, Mrs. Gertrude Maybelle",Mrs,female,40,TRUE,0,0,1,PC 17585,79.2,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+258,1,1,"Cherry, Miss. Gladys",Miss,female,30,FALSE,0,0,1,110152,86.5,FALSE,B77,TRUE,B,S,Southampton
+259,1,1,"Ward, Miss. Anna",Miss,female,35,FALSE,0,0,1,PC 17755,512.33,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+260,1,2,"Parrish, Mrs. (Lutie Davis)",Mrs,female,50,FALSE,0,1,2,230433,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+261,0,3,"Smith, Mr. Thomas",Mr,male,26,TRUE,0,0,1,384461,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+262,1,3,"Asplund, Master. Edvin Rojj Felix",Master,male,3,FALSE,4,2,7,347077,31.39,FALSE,Unknown,FALSE,Unknown,S,Southampton
+263,0,1,"Taussig, Mr. Emil",Mr,male,52,FALSE,1,1,3,110413,79.65,FALSE,E67,TRUE,E,S,Southampton
+264,0,1,"Harrison, Mr. William",Mr,male,40,FALSE,0,0,1,112059,0,TRUE,B94,TRUE,B,S,Southampton
+265,0,3,"Henry, Miss. Delia",Miss,female,18,TRUE,0,0,1,382649,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+266,0,2,"Reeves, Mr. David",Mr,male,36,FALSE,0,0,1,C.A. 17248,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+267,0,3,"Panula, Mr. Ernesti Arvid",Mr,male,16,FALSE,4,1,6,3101295,39.69,FALSE,Unknown,FALSE,Unknown,S,Southampton
+268,1,3,"Persson, Mr. Ernst Ulrik",Mr,male,25,FALSE,1,0,2,347083,7.78,FALSE,Unknown,FALSE,Unknown,S,Southampton
+269,1,1,"Graham, Mrs. William Thompson (Edith Junkins)",Mrs,female,58,FALSE,0,1,2,PC 17582,153.46,FALSE,C125,TRUE,C,S,Southampton
+270,1,1,"Bissette, Miss. Amelia",Miss,female,35,FALSE,0,0,1,PC 17760,135.63,FALSE,C99,TRUE,C,S,Southampton
+271,0,1,"Cairns, Mr. Alexander",Mr,male,40,TRUE,0,0,1,113798,31,FALSE,Unknown,FALSE,Unknown,S,Southampton
+272,1,3,"Tornquist, Mr. William Henry",Mr,male,25,FALSE,0,0,1,LINE,0,TRUE,Unknown,FALSE,Unknown,S,Southampton
+273,1,2,"Mellinger, Mrs. (Elizabeth Anne Maidment)",Mrs,female,41,FALSE,0,1,2,250644,19.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+274,0,1,"Natsch, Mr. Charles H",Mr,male,37,FALSE,0,1,2,PC 17596,29.7,FALSE,C118,TRUE,C,C,Cherbourg
+275,1,3,"Healy, Miss. Hanora ""Nora""",Miss,female,18,TRUE,0,0,1,370375,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+276,1,1,"Andrews, Miss. Kornelia Theodosia",Miss,female,63,FALSE,1,0,2,13502,77.96,FALSE,D7,TRUE,D,S,Southampton
+277,0,3,"Lindblom, Miss. Augusta Charlotta",Miss,female,45,FALSE,0,0,1,347073,7.75,FALSE,Unknown,FALSE,Unknown,S,Southampton
+278,0,2,"Parkes, Mr. Francis ""Frank""",Mr,male,31,TRUE,0,0,1,239853,0,TRUE,Unknown,FALSE,Unknown,S,Southampton
+279,0,3,"Rice, Master. Eric",Master,male,7,FALSE,4,1,6,382652,29.12,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+280,1,3,"Abbott, Mrs. Stanton (Rosa Hunt)",Mrs,female,35,FALSE,1,1,3,C.A. 2673,20.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+281,0,3,"Duane, Mr. Frank",Mr,male,65,FALSE,0,0,1,336439,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+282,0,3,"Olsson, Mr. Nils Johan Goransson",Mr,male,28,FALSE,0,0,1,347464,7.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+283,0,3,"de Pelsmaeker, Mr. Alfons",Mr,male,16,FALSE,0,0,1,345778,9.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+284,1,3,"Dorking, Mr. Edward Arthur",Mr,male,19,FALSE,0,0,1,A/5. 10482,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+285,0,1,"Smith, Mr. Richard William",Mr,male,40,TRUE,0,0,1,113056,26,FALSE,A19,TRUE,A,S,Southampton
+286,0,3,"Stankovic, Mr. Ivan",Mr,male,33,FALSE,0,0,1,349239,8.66,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+287,1,3,"de Mulder, Mr. Theodore",Mr,male,30,FALSE,0,0,1,345774,9.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+288,0,3,"Naidenoff, Mr. Penko",Mr,male,22,FALSE,0,0,1,349206,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+289,1,2,"Hosono, Mr. Masabumi",Mr,male,42,FALSE,0,0,1,237798,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+290,1,3,"Connolly, Miss. Kate",Miss,female,22,FALSE,0,0,1,370373,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+291,1,1,"Barber, Miss. Ellen ""Nellie""",Miss,female,26,FALSE,0,0,1,19877,78.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+292,1,1,"Bishop, Mrs. Dickinson H (Helen Walton)",Mrs,female,19,FALSE,1,0,2,11967,91.08,FALSE,B49,TRUE,B,C,Cherbourg
+293,0,2,"Levy, Mr. Rene Jacques",Mr,male,36,FALSE,0,0,1,SC/Paris 2163,12.88,FALSE,D,TRUE,D,C,Cherbourg
+294,0,3,"Haas, Miss. Aloisia",Miss,female,24,FALSE,0,0,1,349236,8.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+295,0,3,"Mineff, Mr. Ivan",Mr,male,24,FALSE,0,0,1,349233,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+296,0,1,"Lewy, Mr. Ervin G",Mr,male,40,TRUE,0,0,1,PC 17612,27.72,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+297,0,3,"Hanna, Mr. Mansour",Mr,male,23.5,FALSE,0,0,1,2693,7.23,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+298,0,1,"Allison, Miss. Helen Loraine",Miss,female,2,FALSE,1,2,4,113781,151.55,FALSE,C22 C26,TRUE,C,S,Southampton
+299,1,1,"Saalfeld, Mr. Adolphe",Mr,male,40,TRUE,0,0,1,19988,30.5,FALSE,C106,TRUE,C,S,Southampton
+300,1,1,"Baxter, Mrs. James (Helene DeLaudeniere Chaput)",Mrs,female,50,FALSE,0,1,2,PC 17558,247.52,FALSE,B58 B60,TRUE,B,C,Cherbourg
+301,1,3,"Kelly, Miss. Anna Katherine ""Annie Kate""",Miss,female,18,TRUE,0,0,1,9234,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+302,1,3,"McCoy, Mr. Bernard",Mr,male,26,TRUE,2,0,3,367226,23.25,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+303,0,3,"Johnson, Mr. William Cahoone Jr",Mr,male,19,FALSE,0,0,1,LINE,0,TRUE,Unknown,FALSE,Unknown,S,Southampton
+304,1,2,"Keane, Miss. Nora A",Miss,female,24,TRUE,0,0,1,226593,12.35,FALSE,E101,TRUE,E,Q,Queenstown
+305,0,3,"Williams, Mr. Howard Hugh ""Harry""",Mr,male,26,TRUE,0,0,1,A/5 2466,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+306,1,1,"Allison, Master. Hudson Trevor",Master,male,0.92,FALSE,1,2,4,113781,151.55,FALSE,C22 C26,TRUE,C,S,Southampton
+307,1,1,"Fleming, Miss. Margaret",Miss,female,30,TRUE,0,0,1,17421,110.88,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+308,1,1,"Penasco y Castellana, Mrs. Victor de Satode (Maria Josefa Perez de Soto y Vallejo)",Mrs,female,17,FALSE,1,0,2,PC 17758,108.9,FALSE,C65,TRUE,C,C,Cherbourg
+309,0,2,"Abelson, Mr. Samuel",Mr,male,30,FALSE,1,0,2,P/PP 3381,24,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+310,1,1,"Francatelli, Miss. Laura Mabel",Miss,female,30,FALSE,0,0,1,PC 17485,56.93,FALSE,E36,TRUE,E,C,Cherbourg
+311,1,1,"Hays, Miss. Margaret Bechstein",Miss,female,24,FALSE,0,0,1,11767,83.16,FALSE,C54,TRUE,C,C,Cherbourg
+312,1,1,"Ryerson, Miss. Emily Borie",Miss,female,18,FALSE,2,2,5,PC 17608,262.38,FALSE,B57 B59 B63 B66,TRUE,B,C,Cherbourg
+313,0,2,"Lahtinen, Mrs. William (Anna Sylfven)",Mrs,female,26,FALSE,1,1,3,250651,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+314,0,3,"Hendekovic, Mr. Ignjac",Mr,male,28,FALSE,0,0,1,349243,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+315,0,2,"Hart, Mr. Benjamin",Mr,male,43,FALSE,1,1,3,F.C.C. 13529,26.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+316,1,3,"Nilsson, Miss. Helmina Josefina",Miss,female,26,FALSE,0,0,1,347470,7.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+317,1,2,"Kantor, Mrs. Sinai (Miriam Sternin)",Mrs,female,24,FALSE,1,0,2,244367,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+318,0,2,"Moraweck, Dr. Ernest",Rare,male,54,FALSE,0,0,1,29011,14,FALSE,Unknown,FALSE,Unknown,S,Southampton
+319,1,1,"Wick, Miss. Mary Natalie",Miss,female,31,FALSE,0,2,3,36928,164.87,FALSE,C7,TRUE,C,S,Southampton
+320,1,1,"Spedden, Mrs. Frederic Oakley (Margaretta Corning Stone)",Mrs,female,40,FALSE,1,1,3,16966,134.5,FALSE,E34,TRUE,E,C,Cherbourg
+321,0,3,"Dennis, Mr. Samuel",Mr,male,22,FALSE,0,0,1,A/5 21172,7.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+322,0,3,"Danoff, Mr. Yoto",Mr,male,27,FALSE,0,0,1,349219,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+323,1,2,"Slayter, Miss. Hilda Mary",Miss,female,30,FALSE,0,0,1,234818,12.35,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+324,1,2,"Caldwell, Mrs. Albert Francis (Sylvia Mae Harbaugh)",Mrs,female,22,FALSE,1,1,3,248738,29,FALSE,Unknown,FALSE,Unknown,S,Southampton
+325,0,3,"Sage, Mr. George John Jr",Mr,male,26,TRUE,8,2,11,CA. 2343,69.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+326,1,1,"Young, Miss. Marie Grice",Miss,female,36,FALSE,0,0,1,PC 17760,135.63,FALSE,C32,TRUE,C,C,Cherbourg
+327,0,3,"Nysveen, Mr. Johan Hansen",Mr,male,61,FALSE,0,0,1,345364,6.24,FALSE,Unknown,FALSE,Unknown,S,Southampton
+328,1,2,"Ball, Mrs. (Ada E Hall)",Mrs,female,36,FALSE,0,0,1,28551,13,FALSE,D,TRUE,D,S,Southampton
+329,1,3,"Goldsmith, Mrs. Frank John (Emily Alice Brown)",Mrs,female,31,FALSE,1,1,3,363291,20.52,FALSE,Unknown,FALSE,Unknown,S,Southampton
+330,1,1,"Hippach, Miss. Jean Gertrude",Miss,female,16,FALSE,0,1,2,111361,57.98,FALSE,B18,TRUE,B,C,Cherbourg
+331,1,3,"McCoy, Miss. Agnes",Miss,female,18,TRUE,2,0,3,367226,23.25,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+332,0,1,"Partner, Mr. Austen",Mr,male,45.5,FALSE,0,0,1,113043,28.5,FALSE,C124,TRUE,C,S,Southampton
+333,0,1,"Graham, Mr. George Edward",Mr,male,38,FALSE,0,1,2,PC 17582,153.46,FALSE,C91,TRUE,C,S,Southampton
+334,0,3,"Vander Planke, Mr. Leo Edmondus",Mr,male,16,FALSE,2,0,3,345764,18,FALSE,Unknown,FALSE,Unknown,S,Southampton
+335,1,1,"Frauenthal, Mrs. Henry William (Clara Heinsheimer)",Mrs,female,40,TRUE,1,0,2,PC 17611,133.65,FALSE,Unknown,FALSE,Unknown,S,Southampton
+336,0,3,"Denkoff, Mr. Mitto",Mr,male,26,TRUE,0,0,1,349225,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+337,0,1,"Pears, Mr. Thomas Clinton",Mr,male,29,FALSE,1,0,2,113776,66.6,FALSE,C2,TRUE,C,S,Southampton
+338,1,1,"Burns, Miss. Elizabeth Margaret",Miss,female,41,FALSE,0,0,1,16966,134.5,FALSE,E40,TRUE,E,C,Cherbourg
+339,1,3,"Dahl, Mr. Karl Edwart",Mr,male,45,FALSE,0,0,1,7598,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+340,0,1,"Blackwell, Mr. Stephen Weart",Mr,male,45,FALSE,0,0,1,113784,35.5,FALSE,T,TRUE,T,S,Southampton
+341,1,2,"Navratil, Master. Edmond Roger",Master,male,2,FALSE,1,1,3,230080,26,FALSE,F2,TRUE,F,S,Southampton
+342,1,1,"Fortune, Miss. Alice Elizabeth",Miss,female,24,FALSE,3,2,6,19950,263,FALSE,C23 C25 C27,TRUE,C,S,Southampton
+343,0,2,"Collander, Mr. Erik Gustaf",Mr,male,28,FALSE,0,0,1,248740,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+344,0,2,"Sedgwick, Mr. Charles Frederick Waddington",Mr,male,25,FALSE,0,0,1,244361,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+345,0,2,"Fox, Mr. Stanley Hubert",Mr,male,36,FALSE,0,0,1,229236,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+346,1,2,"Brown, Miss. Amelia ""Mildred""",Miss,female,24,FALSE,0,0,1,248733,13,FALSE,F33,TRUE,F,S,Southampton
+347,1,2,"Smith, Miss. Marion Elsie",Miss,female,40,FALSE,0,0,1,31418,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+348,1,3,"Davison, Mrs. Thomas Henry (Mary E Finck)",Mrs,female,31,TRUE,1,0,2,386525,16.1,FALSE,Unknown,FALSE,Unknown,S,Southampton
+349,1,3,"Coutts, Master. William Loch ""William""",Master,male,3,FALSE,1,1,3,C.A. 37671,15.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+350,0,3,"Dimic, Mr. Jovan",Mr,male,42,FALSE,0,0,1,315088,8.66,FALSE,Unknown,FALSE,Unknown,S,Southampton
+351,0,3,"Odahl, Mr. Nils Martin",Mr,male,23,FALSE,0,0,1,7267,9.22,FALSE,Unknown,FALSE,Unknown,S,Southampton
+352,0,1,"Williams-Lambert, Mr. Fletcher Fellows",Mr,male,40,TRUE,0,0,1,113510,35,FALSE,C128,TRUE,C,S,Southampton
+353,0,3,"Elias, Mr. Tannous",Mr,male,15,FALSE,1,1,3,2695,7.23,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+354,0,3,"Arnold-Franchi, Mr. Josef",Mr,male,25,FALSE,1,0,2,349237,17.8,FALSE,Unknown,FALSE,Unknown,S,Southampton
+355,0,3,"Yousif, Mr. Wazli",Mr,male,26,TRUE,0,0,1,2647,7.22,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+356,0,3,"Vanden Steen, Mr. Leo Peter",Mr,male,28,FALSE,0,0,1,345783,9.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+357,1,1,"Bowerman, Miss. Elsie Edith",Miss,female,22,FALSE,0,1,2,113505,55,FALSE,E33,TRUE,E,S,Southampton
+358,0,2,"Funk, Miss. Annie Clemmer",Miss,female,38,FALSE,0,0,1,237671,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+359,1,3,"McGovern, Miss. Mary",Miss,female,18,TRUE,0,0,1,330931,7.88,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+360,1,3,"Mockler, Miss. Helen Mary ""Ellie""",Miss,female,18,TRUE,0,0,1,330980,7.88,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+361,0,3,"Skoog, Mr. Wilhelm",Mr,male,40,FALSE,1,4,6,347088,27.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+362,0,2,"del Carlo, Mr. Sebastiano",Mr,male,29,FALSE,1,0,2,SC/PARIS 2167,27.72,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+363,0,3,"Barbara, Mrs. (Catherine David)",Mrs,female,45,FALSE,0,1,2,2691,14.45,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+364,0,3,"Asim, Mr. Adola",Mr,male,35,FALSE,0,0,1,SOTON/O.Q. 3101310,7.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+365,0,3,"O'Brien, Mr. Thomas",Mr,male,26,TRUE,1,0,2,370365,15.5,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+366,0,3,"Adahl, Mr. Mauritz Nils Martin",Mr,male,30,FALSE,0,0,1,C 7076,7.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+367,1,1,"Warren, Mrs. Frank Manley (Anna Sophia Atkinson)",Mrs,female,60,FALSE,1,0,2,110813,75.25,FALSE,D37,TRUE,D,C,Cherbourg
+368,1,3,"Moussa, Mrs. (Mantoura Boulos)",Mrs,female,31,TRUE,0,0,1,2626,7.23,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+369,1,3,"Jermyn, Miss. Annie",Miss,female,18,TRUE,0,0,1,14313,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+370,1,1,"Aubart, Mme. Leontine Pauline",Mrs,female,24,FALSE,0,0,1,PC 17477,69.3,FALSE,B35,TRUE,B,C,Cherbourg
+371,1,1,"Harder, Mr. George Achilles",Mr,male,25,FALSE,1,0,2,11765,55.44,FALSE,E50,TRUE,E,C,Cherbourg
+372,0,3,"Wiklund, Mr. Jakob Alfred",Mr,male,18,FALSE,1,0,2,3101267,6.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+373,0,3,"Beavan, Mr. William Thomas",Mr,male,19,FALSE,0,0,1,323951,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+374,0,1,"Ringhini, Mr. Sante",Mr,male,22,FALSE,0,0,1,PC 17760,135.63,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+375,0,3,"Palsson, Miss. Stina Viola",Miss,female,3,FALSE,3,1,5,349909,21.08,FALSE,Unknown,FALSE,Unknown,S,Southampton
+376,1,1,"Meyer, Mrs. Edgar Joseph (Leila Saks)",Mrs,female,40,TRUE,1,0,2,PC 17604,82.17,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+377,1,3,"Landergren, Miss. Aurora Adelia",Miss,female,22,FALSE,0,0,1,C 7077,7.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+378,0,1,"Widener, Mr. Harry Elkins",Mr,male,27,FALSE,0,2,3,113503,211.5,FALSE,C82,TRUE,C,C,Cherbourg
+379,0,3,"Betros, Mr. Tannous",Mr,male,20,FALSE,0,0,1,2648,4.01,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+380,0,3,"Gustafsson, Mr. Karl Gideon",Mr,male,19,FALSE,0,0,1,347069,7.78,FALSE,Unknown,FALSE,Unknown,S,Southampton
+381,1,1,"Bidois, Miss. Rosalie",Miss,female,42,FALSE,0,0,1,PC 17757,227.52,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+382,1,3,"Nakid, Miss. Maria (""Mary"")",Miss,female,1,FALSE,0,2,3,2653,15.74,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+383,0,3,"Tikkanen, Mr. Juho",Mr,male,32,FALSE,0,0,1,STON/O 2. 3101293,7.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+384,1,1,"Holverson, Mrs. Alexander Oskar (Mary Aline Towner)",Mrs,female,35,FALSE,1,0,2,113789,52,FALSE,Unknown,FALSE,Unknown,S,Southampton
+385,0,3,"Plotcharsky, Mr. Vasil",Mr,male,26,TRUE,0,0,1,349227,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+386,0,2,"Davies, Mr. Charles Henry",Mr,male,18,FALSE,0,0,1,S.O.C. 14879,73.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+387,0,3,"Goodwin, Master. Sidney Leonard",Master,male,1,FALSE,5,2,8,CA 2144,46.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+388,1,2,"Buss, Miss. Kate",Miss,female,36,FALSE,0,0,1,27849,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+389,0,3,"Sadlier, Mr. Matthew",Mr,male,26,TRUE,0,0,1,367655,7.73,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+390,1,2,"Lehmann, Miss. Bertha",Miss,female,17,FALSE,0,0,1,SC 1748,12,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+391,1,1,"Carter, Mr. William Ernest",Mr,male,36,FALSE,1,2,4,113760,120,FALSE,B96 B98,TRUE,B,S,Southampton
+392,1,3,"Jansson, Mr. Carl Olof",Mr,male,21,FALSE,0,0,1,350034,7.8,FALSE,Unknown,FALSE,Unknown,S,Southampton
+393,0,3,"Gustafsson, Mr. Johan Birger",Mr,male,28,FALSE,2,0,3,3101277,7.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+394,1,1,"Newell, Miss. Marjorie",Miss,female,23,FALSE,1,0,2,35273,113.28,FALSE,D36,TRUE,D,C,Cherbourg
+395,1,3,"Sandstrom, Mrs. Hjalmar (Agnes Charlotta Bengtsson)",Mrs,female,24,FALSE,0,2,3,PP 9549,16.7,FALSE,G6,TRUE,G,S,Southampton
+396,0,3,"Johansson, Mr. Erik",Mr,male,22,FALSE,0,0,1,350052,7.8,FALSE,Unknown,FALSE,Unknown,S,Southampton
+397,0,3,"Olsson, Miss. Elina",Miss,female,31,FALSE,0,0,1,350407,7.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+398,0,2,"McKane, Mr. Peter David",Mr,male,46,FALSE,0,0,1,28403,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+399,0,2,"Pain, Dr. Alfred",Rare,male,23,FALSE,0,0,1,244278,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+400,1,2,"Trout, Mrs. William H (Jessie L)",Mrs,female,28,FALSE,0,0,1,240929,12.65,FALSE,Unknown,FALSE,Unknown,S,Southampton
+401,1,3,"Niskanen, Mr. Juha",Mr,male,39,FALSE,0,0,1,STON/O 2. 3101289,7.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+402,0,3,"Adams, Mr. John",Mr,male,26,FALSE,0,0,1,341826,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+403,0,3,"Jussila, Miss. Mari Aina",Miss,female,21,FALSE,1,0,2,4137,9.82,FALSE,Unknown,FALSE,Unknown,S,Southampton
+404,0,3,"Hakkarainen, Mr. Pekka Pietari",Mr,male,28,FALSE,1,0,2,STON/O2. 3101279,15.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+405,0,3,"Oreskovic, Miss. Marija",Miss,female,20,FALSE,0,0,1,315096,8.66,FALSE,Unknown,FALSE,Unknown,S,Southampton
+406,0,2,"Gale, Mr. Shadrach",Mr,male,34,FALSE,1,0,2,28664,21,FALSE,Unknown,FALSE,Unknown,S,Southampton
+407,0,3,"Widegren, Mr. Carl/Charles Peter",Mr,male,51,FALSE,0,0,1,347064,7.75,FALSE,Unknown,FALSE,Unknown,S,Southampton
+408,1,2,"Richards, Master. William Rowe",Master,male,3,FALSE,1,1,3,29106,18.75,FALSE,Unknown,FALSE,Unknown,S,Southampton
+409,0,3,"Birkeland, Mr. Hans Martin Monsen",Mr,male,21,FALSE,0,0,1,312992,7.78,FALSE,Unknown,FALSE,Unknown,S,Southampton
+410,0,3,"Lefebre, Miss. Ida",Miss,female,18,TRUE,3,1,5,4133,25.47,FALSE,Unknown,FALSE,Unknown,S,Southampton
+411,0,3,"Sdycoff, Mr. Todor",Mr,male,26,TRUE,0,0,1,349222,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+412,0,3,"Hart, Mr. Henry",Mr,male,26,TRUE,0,0,1,394140,6.86,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+413,1,1,"Minahan, Miss. Daisy E",Miss,female,33,FALSE,1,0,2,19928,90,FALSE,C78,TRUE,C,Q,Queenstown
+414,0,2,"Cunningham, Mr. Alfred Fleming",Mr,male,31,TRUE,0,0,1,239853,0,TRUE,Unknown,FALSE,Unknown,S,Southampton
+415,1,3,"Sundman, Mr. Johan Julian",Mr,male,44,FALSE,0,0,1,STON/O 2. 3101269,7.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+416,0,3,"Meek, Mrs. Thomas (Annie Louise Rowley)",Mrs,female,31,TRUE,0,0,1,343095,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+417,1,2,"Drew, Mrs. James Vivian (Lulu Thorne Christian)",Mrs,female,34,FALSE,1,1,3,28220,32.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+418,1,2,"Silven, Miss. Lyyli Karoliina",Miss,female,18,FALSE,0,2,3,250652,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+419,0,2,"Matthews, Mr. William John",Mr,male,30,FALSE,0,0,1,28228,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+420,0,3,"Van Impe, Miss. Catharina",Miss,female,10,FALSE,0,2,3,345773,24.15,FALSE,Unknown,FALSE,Unknown,S,Southampton
+421,0,3,"Gheorgheff, Mr. Stanio",Mr,male,26,TRUE,0,0,1,349254,7.9,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+422,0,3,"Charters, Mr. David",Mr,male,21,FALSE,0,0,1,A/5. 13032,7.73,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+423,0,3,"Zimmerman, Mr. Leo",Mr,male,29,FALSE,0,0,1,315082,7.88,FALSE,Unknown,FALSE,Unknown,S,Southampton
+424,0,3,"Danbom, Mrs. Ernst Gilbert (Anna Sigrid Maria Brogren)",Mrs,female,28,FALSE,1,1,3,347080,14.4,FALSE,Unknown,FALSE,Unknown,S,Southampton
+425,0,3,"Rosblom, Mr. Viktor Richard",Mr,male,18,FALSE,1,1,3,370129,20.21,FALSE,Unknown,FALSE,Unknown,S,Southampton
+426,0,3,"Wiseman, Mr. Phillippe",Mr,male,26,TRUE,0,0,1,A/4. 34244,7.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+427,1,2,"Clarke, Mrs. Charles V (Ada Maria Winfield)",Mrs,female,28,FALSE,1,0,2,2003,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+428,1,2,"Phillips, Miss. Kate Florence (""Mrs Kate Louise Phillips Marshall"")",Miss,female,19,FALSE,0,0,1,250655,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+429,0,3,"Flynn, Mr. James",Mr,male,26,TRUE,0,0,1,364851,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+430,1,3,"Pickard, Mr. Berk (Berk Trembisky)",Mr,male,32,FALSE,0,0,1,SOTON/O.Q. 392078,8.05,FALSE,E10,TRUE,E,S,Southampton
+431,1,1,"Bjornstrom-Steffansson, Mr. Mauritz Hakan",Mr,male,28,FALSE,0,0,1,110564,26.55,FALSE,C52,TRUE,C,S,Southampton
+432,1,3,"Thorneycroft, Mrs. Percival (Florence Kate White)",Mrs,female,31,TRUE,1,0,2,376564,16.1,FALSE,Unknown,FALSE,Unknown,S,Southampton
+433,1,2,"Louch, Mrs. Charles Alexander (Alice Adelaide Slow)",Mrs,female,42,FALSE,1,0,2,SC/AH 3085,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+434,0,3,"Kallio, Mr. Nikolai Erland",Mr,male,17,FALSE,0,0,1,STON/O 2. 3101274,7.12,FALSE,Unknown,FALSE,Unknown,S,Southampton
+435,0,1,"Silvey, Mr. William Baird",Mr,male,50,FALSE,1,0,2,13507,55.9,FALSE,E44,TRUE,E,S,Southampton
+436,1,1,"Carter, Miss. Lucile Polk",Miss,female,14,FALSE,1,2,4,113760,120,FALSE,B96 B98,TRUE,B,S,Southampton
+437,0,3,"Ford, Miss. Doolina Margaret ""Daisy""",Miss,female,21,FALSE,2,2,5,W./C. 6608,34.38,FALSE,Unknown,FALSE,Unknown,S,Southampton
+438,1,2,"Richards, Mrs. Sidney (Emily Hocking)",Mrs,female,24,FALSE,2,3,6,29106,18.75,FALSE,Unknown,FALSE,Unknown,S,Southampton
+439,0,1,"Fortune, Mr. Mark",Mr,male,64,FALSE,1,4,6,19950,263,FALSE,C23 C25 C27,TRUE,C,S,Southampton
+440,0,2,"Kvillner, Mr. Johan Henrik Johannesson",Mr,male,31,FALSE,0,0,1,C.A. 18723,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+441,1,2,"Hart, Mrs. Benjamin (Esther Ada Bloomfield)",Mrs,female,45,FALSE,1,1,3,F.C.C. 13529,26.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+442,0,3,"Hampe, Mr. Leon",Mr,male,20,FALSE,0,0,1,345769,9.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+443,0,3,"Petterson, Mr. Johan Emil",Mr,male,25,FALSE,1,0,2,347076,7.78,FALSE,Unknown,FALSE,Unknown,S,Southampton
+444,1,2,"Reynaldo, Ms. Encarnacion",Miss,female,28,FALSE,0,0,1,230434,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+445,1,3,"Johannesen-Bratthammer, Mr. Bernt",Mr,male,26,TRUE,0,0,1,65306,8.11,FALSE,Unknown,FALSE,Unknown,S,Southampton
+446,1,1,"Dodge, Master. Washington",Master,male,4,FALSE,0,2,3,33638,81.86,FALSE,A34,TRUE,A,S,Southampton
+447,1,2,"Mellinger, Miss. Madeleine Violet",Miss,female,13,FALSE,0,1,2,250644,19.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+448,1,1,"Seward, Mr. Frederic Kimber",Mr,male,34,FALSE,0,0,1,113794,26.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+449,1,3,"Baclini, Miss. Marie Catherine",Miss,female,5,FALSE,2,1,4,2666,19.26,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+450,1,1,"Peuchen, Major. Arthur Godfrey",Rare,male,52,FALSE,0,0,1,113786,30.5,FALSE,C104,TRUE,C,S,Southampton
+451,0,2,"West, Mr. Edwy Arthur",Mr,male,36,FALSE,1,2,4,C.A. 34651,27.75,FALSE,Unknown,FALSE,Unknown,S,Southampton
+452,0,3,"Hagland, Mr. Ingvald Olai Olsen",Mr,male,26,TRUE,1,0,2,65303,19.97,FALSE,Unknown,FALSE,Unknown,S,Southampton
+453,0,1,"Foreman, Mr. Benjamin Laventall",Mr,male,30,FALSE,0,0,1,113051,27.75,FALSE,C111,TRUE,C,C,Cherbourg
+454,1,1,"Goldenberg, Mr. Samuel L",Mr,male,49,FALSE,1,0,2,17453,89.1,FALSE,C92,TRUE,C,C,Cherbourg
+455,0,3,"Peduzzi, Mr. Joseph",Mr,male,26,TRUE,0,0,1,A/5 2817,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+456,1,3,"Jalsevac, Mr. Ivan",Mr,male,29,FALSE,0,0,1,349240,7.9,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+457,0,1,"Millet, Mr. Francis Davis",Mr,male,65,FALSE,0,0,1,13509,26.55,FALSE,E38,TRUE,E,S,Southampton
+458,1,1,"Kenyon, Mrs. Frederick R (Marion)",Mrs,female,40,TRUE,1,0,2,17464,51.86,FALSE,D21,TRUE,D,S,Southampton
+459,1,2,"Toomey, Miss. Ellen",Miss,female,50,FALSE,0,0,1,F.C.C. 13531,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+460,0,3,"O'Connor, Mr. Maurice",Mr,male,26,TRUE,0,0,1,371060,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+461,1,1,"Anderson, Mr. Harry",Mr,male,48,FALSE,0,0,1,19952,26.55,FALSE,E12,TRUE,E,S,Southampton
+462,0,3,"Morley, Mr. William",Mr,male,34,FALSE,0,0,1,364506,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+463,0,1,"Gee, Mr. Arthur H",Mr,male,47,FALSE,0,0,1,111320,38.5,FALSE,E63,TRUE,E,S,Southampton
+464,0,2,"Milling, Mr. Jacob Christian",Mr,male,48,FALSE,0,0,1,234360,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+465,0,3,"Maisner, Mr. Simon",Mr,male,26,TRUE,0,0,1,A/S 2816,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+466,0,3,"Goncalves, Mr. Manuel Estanslas",Mr,male,38,FALSE,0,0,1,SOTON/O.Q. 3101306,7.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+467,0,2,"Campbell, Mr. William",Mr,male,31,TRUE,0,0,1,239853,0,TRUE,Unknown,FALSE,Unknown,S,Southampton
+468,0,1,"Smart, Mr. John Montgomery",Mr,male,56,FALSE,0,0,1,113792,26.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+469,0,3,"Scanlan, Mr. James",Mr,male,26,TRUE,0,0,1,36209,7.72,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+470,1,3,"Baclini, Miss. Helene Barbara",Miss,female,0.75,FALSE,2,1,4,2666,19.26,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+471,0,3,"Keefe, Mr. Arthur",Mr,male,26,TRUE,0,0,1,323592,7.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+472,0,3,"Cacic, Mr. Luka",Mr,male,38,FALSE,0,0,1,315089,8.66,FALSE,Unknown,FALSE,Unknown,S,Southampton
+473,1,2,"West, Mrs. Edwy Arthur (Ada Mary Worth)",Mrs,female,33,FALSE,1,2,4,C.A. 34651,27.75,FALSE,Unknown,FALSE,Unknown,S,Southampton
+474,1,2,"Jerwan, Mrs. Amin S (Marie Marthe Thuillard)",Mrs,female,23,FALSE,0,0,1,SC/AH Basle 541,13.79,FALSE,D,TRUE,D,C,Cherbourg
+475,0,3,"Strandberg, Miss. Ida Sofia",Miss,female,22,FALSE,0,0,1,7553,9.84,FALSE,Unknown,FALSE,Unknown,S,Southampton
+476,0,1,"Clifford, Mr. George Quincy",Mr,male,40,TRUE,0,0,1,110465,52,FALSE,A14,TRUE,A,S,Southampton
+477,0,2,"Renouf, Mr. Peter Henry",Mr,male,34,FALSE,1,0,2,31027,21,FALSE,Unknown,FALSE,Unknown,S,Southampton
+478,0,3,"Braund, Mr. Lewis Richard",Mr,male,29,FALSE,1,0,2,3460,7.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+479,0,3,"Karlsson, Mr. Nils August",Mr,male,22,FALSE,0,0,1,350060,7.52,FALSE,Unknown,FALSE,Unknown,S,Southampton
+480,1,3,"Hirvonen, Miss. Hildur E",Miss,female,2,FALSE,0,1,2,3101298,12.29,FALSE,Unknown,FALSE,Unknown,S,Southampton
+481,0,3,"Goodwin, Master. Harold Victor",Master,male,9,FALSE,5,2,8,CA 2144,46.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+482,0,2,"Frost, Mr. Anthony Wood ""Archie""",Mr,male,31,TRUE,0,0,1,239854,0,TRUE,Unknown,FALSE,Unknown,S,Southampton
+483,0,3,"Rouse, Mr. Richard Henry",Mr,male,50,FALSE,0,0,1,A/5 3594,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+484,1,3,"Turkula, Mrs. (Hedwig)",Mrs,female,63,FALSE,0,0,1,4134,9.59,FALSE,Unknown,FALSE,Unknown,S,Southampton
+485,1,1,"Bishop, Mr. Dickinson H",Mr,male,25,FALSE,1,0,2,11967,91.08,FALSE,B49,TRUE,B,C,Cherbourg
+486,0,3,"Lefebre, Miss. Jeannie",Miss,female,18,TRUE,3,1,5,4133,25.47,FALSE,Unknown,FALSE,Unknown,S,Southampton
+487,1,1,"Hoyt, Mrs. Frederick Maxfield (Jane Anne Forby)",Mrs,female,35,FALSE,1,0,2,19943,90,FALSE,C93,TRUE,C,S,Southampton
+488,0,1,"Kent, Mr. Edward Austin",Mr,male,58,FALSE,0,0,1,11771,29.7,FALSE,B37,TRUE,B,C,Cherbourg
+489,0,3,"Somerton, Mr. Francis William",Mr,male,30,FALSE,0,0,1,A.5. 18509,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+490,1,3,"Coutts, Master. Eden Leslie ""Neville""",Master,male,9,FALSE,1,1,3,C.A. 37671,15.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+491,0,3,"Hagland, Mr. Konrad Mathias Reiersen",Mr,male,26,TRUE,1,0,2,65304,19.97,FALSE,Unknown,FALSE,Unknown,S,Southampton
+492,0,3,"Windelov, Mr. Einar",Mr,male,21,FALSE,0,0,1,SOTON/OQ 3101317,7.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+493,0,1,"Molson, Mr. Harry Markland",Mr,male,55,FALSE,0,0,1,113787,30.5,FALSE,C30,TRUE,C,S,Southampton
+494,0,1,"Artagaveytia, Mr. Ramon",Mr,male,71,FALSE,0,0,1,PC 17609,49.5,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+495,0,3,"Stanley, Mr. Edward Roland",Mr,male,21,FALSE,0,0,1,A/4 45380,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+496,0,3,"Yousseff, Mr. Gerious",Mr,male,26,TRUE,0,0,1,2627,14.46,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+497,1,1,"Eustis, Miss. Elizabeth Mussey",Miss,female,54,FALSE,1,0,2,36947,78.27,FALSE,D20,TRUE,D,C,Cherbourg
+498,0,3,"Shellard, Mr. Frederick William",Mr,male,26,TRUE,0,0,1,C.A. 6212,15.1,FALSE,Unknown,FALSE,Unknown,S,Southampton
+499,0,1,"Allison, Mrs. Hudson J C (Bessie Waldo Daniels)",Mrs,female,25,FALSE,1,2,4,113781,151.55,FALSE,C22 C26,TRUE,C,S,Southampton
+500,0,3,"Svensson, Mr. Olof",Mr,male,24,FALSE,0,0,1,350035,7.8,FALSE,Unknown,FALSE,Unknown,S,Southampton
+501,0,3,"Calic, Mr. Petar",Mr,male,17,FALSE,0,0,1,315086,8.66,FALSE,Unknown,FALSE,Unknown,S,Southampton
+502,0,3,"Canavan, Miss. Mary",Miss,female,21,FALSE,0,0,1,364846,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+503,0,3,"O'Sullivan, Miss. Bridget Mary",Miss,female,18,TRUE,0,0,1,330909,7.63,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+504,0,3,"Laitinen, Miss. Kristina Sofia",Miss,female,37,FALSE,0,0,1,4135,9.59,FALSE,Unknown,FALSE,Unknown,S,Southampton
+505,1,1,"Maioni, Miss. Roberta",Miss,female,16,FALSE,0,0,1,110152,86.5,FALSE,B79,TRUE,B,S,Southampton
+506,0,1,"Penasco y Castellana, Mr. Victor de Satode",Mr,male,18,FALSE,1,0,2,PC 17758,108.9,FALSE,C65,TRUE,C,C,Cherbourg
+507,1,2,"Quick, Mrs. Frederick Charles (Jane Richards)",Mrs,female,33,FALSE,0,2,3,26360,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+508,1,1,"Bradley, Mr. George (""George Arthur Brayton"")",Mr,male,40,TRUE,0,0,1,111427,26.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+509,0,3,"Olsen, Mr. Henry Margido",Mr,male,28,FALSE,0,0,1,C 4001,22.52,FALSE,Unknown,FALSE,Unknown,S,Southampton
+510,1,3,"Lang, Mr. Fang",Mr,male,26,FALSE,0,0,1,1601,56.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+511,1,3,"Daly, Mr. Eugene Patrick",Mr,male,29,FALSE,0,0,1,382651,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+512,0,3,"Webber, Mr. James",Mr,male,26,TRUE,0,0,1,SOTON/OQ 3101316,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+513,1,1,"McGough, Mr. James Robert",Mr,male,36,FALSE,0,0,1,PC 17473,26.29,FALSE,E25,TRUE,E,S,Southampton
+514,1,1,"Rothschild, Mrs. Martin (Elizabeth L. Barrett)",Mrs,female,54,FALSE,1,0,2,PC 17603,59.4,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+515,0,3,"Coleff, Mr. Satio",Mr,male,24,FALSE,0,0,1,349209,7.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+516,0,1,"Walker, Mr. William Anderson",Mr,male,47,FALSE,0,0,1,36967,34.02,FALSE,D46,TRUE,D,S,Southampton
+517,1,2,"Lemore, Mrs. (Amelia Milley)",Mrs,female,34,FALSE,0,0,1,C.A. 34260,10.5,FALSE,F33,TRUE,F,S,Southampton
+518,0,3,"Ryan, Mr. Patrick",Mr,male,26,TRUE,0,0,1,371110,24.15,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+519,1,2,"Angle, Mrs. William A (Florence ""Mary"" Agnes Hughes)",Mrs,female,36,FALSE,1,0,2,226875,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+520,0,3,"Pavlovic, Mr. Stefo",Mr,male,32,FALSE,0,0,1,349242,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+521,1,1,"Perreault, Miss. Anne",Miss,female,30,FALSE,0,0,1,12749,93.5,FALSE,B73,TRUE,B,S,Southampton
+522,0,3,"Vovk, Mr. Janko",Mr,male,22,FALSE,0,0,1,349252,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+523,0,3,"Lahoud, Mr. Sarkis",Mr,male,26,TRUE,0,0,1,2624,7.22,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+524,1,1,"Hippach, Mrs. Louis Albert (Ida Sophia Fischer)",Mrs,female,44,FALSE,0,1,2,111361,57.98,FALSE,B18,TRUE,B,C,Cherbourg
+525,0,3,"Kassem, Mr. Fared",Mr,male,26,TRUE,0,0,1,2700,7.23,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+526,0,3,"Farrell, Mr. James",Mr,male,40.5,FALSE,0,0,1,367232,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+527,1,2,"Ridsdale, Miss. Lucy",Miss,female,50,FALSE,0,0,1,W./C. 14258,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+528,0,1,"Farthing, Mr. John",Mr,male,40,TRUE,0,0,1,PC 17483,221.78,FALSE,C95,TRUE,C,S,Southampton
+529,0,3,"Salonen, Mr. Johan Werner",Mr,male,39,FALSE,0,0,1,3101296,7.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+530,0,2,"Hocking, Mr. Richard George",Mr,male,23,FALSE,2,1,4,29104,11.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+531,1,2,"Quick, Miss. Phyllis May",Miss,female,2,FALSE,1,1,3,26360,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+532,0,3,"Toufik, Mr. Nakli",Mr,male,26,TRUE,0,0,1,2641,7.23,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+533,0,3,"Elias, Mr. Joseph Jr",Mr,male,17,FALSE,1,1,3,2690,7.23,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+534,1,3,"Peter, Mrs. Catherine (Catherine Rizk)",Mrs,female,31,TRUE,0,2,3,2668,22.36,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+535,0,3,"Cacic, Miss. Marija",Miss,female,30,FALSE,0,0,1,315084,8.66,FALSE,Unknown,FALSE,Unknown,S,Southampton
+536,1,2,"Hart, Miss. Eva Miriam",Miss,female,7,FALSE,0,2,3,F.C.C. 13529,26.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+537,0,1,"Butt, Major. Archibald Willingham",Rare,male,45,FALSE,0,0,1,113050,26.55,FALSE,B38,TRUE,B,S,Southampton
+538,1,1,"LeRoy, Miss. Bertha",Miss,female,30,FALSE,0,0,1,PC 17761,106.42,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+539,0,3,"Risien, Mr. Samuel Beard",Mr,male,26,TRUE,0,0,1,364498,14.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+540,1,1,"Frolicher, Miss. Hedwig Margaritha",Miss,female,22,FALSE,0,2,3,13568,49.5,FALSE,B39,TRUE,B,C,Cherbourg
+541,1,1,"Crosby, Miss. Harriet R",Miss,female,36,FALSE,0,2,3,WE/P 5735,71,FALSE,B22,TRUE,B,S,Southampton
+542,0,3,"Andersson, Miss. Ingeborg Constanzia",Miss,female,9,FALSE,4,2,7,347082,31.28,FALSE,Unknown,FALSE,Unknown,S,Southampton
+543,0,3,"Andersson, Miss. Sigrid Elisabeth",Miss,female,11,FALSE,4,2,7,347082,31.28,FALSE,Unknown,FALSE,Unknown,S,Southampton
+544,1,2,"Beane, Mr. Edward",Mr,male,32,FALSE,1,0,2,2908,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+545,0,1,"Douglas, Mr. Walter Donald",Mr,male,50,FALSE,1,0,2,PC 17761,106.42,FALSE,C86,TRUE,C,C,Cherbourg
+546,0,1,"Nicholson, Mr. Arthur Ernest",Mr,male,64,FALSE,0,0,1,693,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+547,1,2,"Beane, Mrs. Edward (Ethel Clarke)",Mrs,female,19,FALSE,1,0,2,2908,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+548,1,2,"Padro y Manent, Mr. Julian",Mr,male,31,TRUE,0,0,1,SC/PARIS 2146,13.86,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+549,0,3,"Goldsmith, Mr. Frank John",Mr,male,33,FALSE,1,1,3,363291,20.52,FALSE,Unknown,FALSE,Unknown,S,Southampton
+550,1,2,"Davies, Master. John Morgan Jr",Master,male,8,FALSE,1,1,3,C.A. 33112,36.75,FALSE,Unknown,FALSE,Unknown,S,Southampton
+551,1,1,"Thayer, Mr. John Borland Jr",Mr,male,17,FALSE,0,2,3,17421,110.88,FALSE,C70,TRUE,C,C,Cherbourg
+552,0,2,"Sharp, Mr. Percival James R",Mr,male,27,FALSE,0,0,1,244358,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+553,0,3,"O'Brien, Mr. Timothy",Mr,male,26,TRUE,0,0,1,330979,7.83,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+554,1,3,"Leeni, Mr. Fahim (""Philip Zenni"")",Mr,male,22,FALSE,0,0,1,2620,7.22,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+555,1,3,"Ohman, Miss. Velin",Miss,female,22,FALSE,0,0,1,347085,7.78,FALSE,Unknown,FALSE,Unknown,S,Southampton
+556,0,1,"Wright, Mr. George",Mr,male,62,FALSE,0,0,1,113807,26.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+557,1,1,"Duff Gordon, Lady. (Lucille Christiana Sutherland) (""Mrs Morgan"")",Rare,female,48,FALSE,1,0,2,11755,39.6,FALSE,A16,TRUE,A,C,Cherbourg
+558,0,1,"Robbins, Mr. Victor",Mr,male,40,TRUE,0,0,1,PC 17757,227.52,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+559,1,1,"Taussig, Mrs. Emil (Tillie Mandelbaum)",Mrs,female,39,FALSE,1,1,3,110413,79.65,FALSE,E67,TRUE,E,S,Southampton
+560,1,3,"de Messemaeker, Mrs. Guillaume Joseph (Emma)",Mrs,female,36,FALSE,1,0,2,345572,17.4,FALSE,Unknown,FALSE,Unknown,S,Southampton
+561,0,3,"Morrow, Mr. Thomas Rowan",Mr,male,26,TRUE,0,0,1,372622,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+562,0,3,"Sivic, Mr. Husein",Mr,male,40,FALSE,0,0,1,349251,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+563,0,2,"Norman, Mr. Robert Douglas",Mr,male,28,FALSE,0,0,1,218629,13.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+564,0,3,"Simmons, Mr. John",Mr,male,26,TRUE,0,0,1,SOTON/OQ 392082,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+565,0,3,"Meanwell, Miss. (Marion Ogden)",Miss,female,18,TRUE,0,0,1,SOTON/O.Q. 392087,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+566,0,3,"Davies, Mr. Alfred J",Mr,male,24,FALSE,2,0,3,A/4 48871,24.15,FALSE,Unknown,FALSE,Unknown,S,Southampton
+567,0,3,"Stoytcheff, Mr. Ilia",Mr,male,19,FALSE,0,0,1,349205,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+568,0,3,"Palsson, Mrs. Nils (Alma Cornelia Berglund)",Mrs,female,29,FALSE,0,4,5,349909,21.08,FALSE,Unknown,FALSE,Unknown,S,Southampton
+569,0,3,"Doharr, Mr. Tannous",Mr,male,26,TRUE,0,0,1,2686,7.23,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+570,1,3,"Jonsson, Mr. Carl",Mr,male,32,FALSE,0,0,1,350417,7.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+571,1,2,"Harris, Mr. George",Mr,male,62,FALSE,0,0,1,S.W./PP 752,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+572,1,1,"Appleton, Mrs. Edward Dale (Charlotte Lamson)",Mrs,female,53,FALSE,2,0,3,11769,51.48,FALSE,C101,TRUE,C,S,Southampton
+573,1,1,"Flynn, Mr. John Irwin (""Irving"")",Mr,male,36,FALSE,0,0,1,PC 17474,26.39,FALSE,E25,TRUE,E,S,Southampton
+574,1,3,"Kelly, Miss. Mary",Miss,female,18,TRUE,0,0,1,14312,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+575,0,3,"Rush, Mr. Alfred George John",Mr,male,16,FALSE,0,0,1,A/4. 20589,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+576,0,3,"Patchett, Mr. George",Mr,male,19,FALSE,0,0,1,358585,14.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+577,1,2,"Garside, Miss. Ethel",Miss,female,34,FALSE,0,0,1,243880,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+578,1,1,"Silvey, Mrs. William Baird (Alice Munger)",Mrs,female,39,FALSE,1,0,2,13507,55.9,FALSE,E44,TRUE,E,S,Southampton
+579,0,3,"Caram, Mrs. Joseph (Maria Elias)",Mrs,female,31,TRUE,1,0,2,2689,14.46,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+580,1,3,"Jussila, Mr. Eiriik",Mr,male,32,FALSE,0,0,1,STON/O 2. 3101286,7.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+581,1,2,"Christy, Miss. Julie Rachel",Miss,female,25,FALSE,1,1,3,237789,30,FALSE,Unknown,FALSE,Unknown,S,Southampton
+582,1,1,"Thayer, Mrs. John Borland (Marian Longstreth Morris)",Mrs,female,39,FALSE,1,1,3,17421,110.88,FALSE,C68,TRUE,C,C,Cherbourg
+583,0,2,"Downton, Mr. William James",Mr,male,54,FALSE,0,0,1,28403,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+584,0,1,"Ross, Mr. John Hugo",Mr,male,36,FALSE,0,0,1,13049,40.12,FALSE,A10,TRUE,A,C,Cherbourg
+585,0,3,"Paulner, Mr. Uscher",Mr,male,26,TRUE,0,0,1,3411,8.71,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+586,1,1,"Taussig, Miss. Ruth",Miss,female,18,FALSE,0,2,3,110413,79.65,FALSE,E68,TRUE,E,S,Southampton
+587,0,2,"Jarvis, Mr. John Denzil",Mr,male,47,FALSE,0,0,1,237565,15,FALSE,Unknown,FALSE,Unknown,S,Southampton
+588,1,1,"Frolicher-Stehli, Mr. Maxmillian",Mr,male,60,FALSE,1,1,3,13567,79.2,FALSE,B41,TRUE,B,C,Cherbourg
+589,0,3,"Gilinski, Mr. Eliezer",Mr,male,22,FALSE,0,0,1,14973,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+590,0,3,"Murdlin, Mr. Joseph",Mr,male,26,TRUE,0,0,1,A./5. 3235,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+591,0,3,"Rintamaki, Mr. Matti",Mr,male,35,FALSE,0,0,1,STON/O 2. 3101273,7.12,FALSE,Unknown,FALSE,Unknown,S,Southampton
+592,1,1,"Stephenson, Mrs. Walter Bertram (Martha Eustis)",Mrs,female,52,FALSE,1,0,2,36947,78.27,FALSE,D20,TRUE,D,C,Cherbourg
+593,0,3,"Elsbury, Mr. William James",Mr,male,47,FALSE,0,0,1,A/5 3902,7.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+594,0,3,"Bourke, Miss. Mary",Miss,female,18,TRUE,0,2,3,364848,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+595,0,2,"Chapman, Mr. John Henry",Mr,male,37,FALSE,1,0,2,SC/AH 29037,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+596,0,3,"Van Impe, Mr. Jean Baptiste",Mr,male,36,FALSE,1,1,3,345773,24.15,FALSE,Unknown,FALSE,Unknown,S,Southampton
+597,1,2,"Leitch, Miss. Jessie Wills",Miss,female,24,TRUE,0,0,1,248727,33,FALSE,Unknown,FALSE,Unknown,S,Southampton
+598,0,3,"Johnson, Mr. Alfred",Mr,male,49,FALSE,0,0,1,LINE,0,TRUE,Unknown,FALSE,Unknown,S,Southampton
+599,0,3,"Boulos, Mr. Hanna",Mr,male,26,TRUE,0,0,1,2664,7.22,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+600,1,1,"Duff Gordon, Sir. Cosmo Edmund (""Mr Morgan"")",Rare,male,49,FALSE,1,0,2,PC 17485,56.93,FALSE,A20,TRUE,A,C,Cherbourg
+601,1,2,"Jacobsohn, Mrs. Sidney Samuel (Amy Frances Christy)",Mrs,female,24,FALSE,2,1,4,243847,27,FALSE,Unknown,FALSE,Unknown,S,Southampton
+602,0,3,"Slabenoff, Mr. Petco",Mr,male,26,TRUE,0,0,1,349214,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+603,0,1,"Harrington, Mr. Charles H",Mr,male,40,TRUE,0,0,1,113796,42.4,FALSE,Unknown,FALSE,Unknown,S,Southampton
+604,0,3,"Torber, Mr. Ernst William",Mr,male,44,FALSE,0,0,1,364511,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+605,1,1,"Homer, Mr. Harry (""Mr E Haven"")",Mr,male,35,FALSE,0,0,1,111426,26.55,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+606,0,3,"Lindell, Mr. Edvard Bengtsson",Mr,male,36,FALSE,1,0,2,349910,15.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+607,0,3,"Karaic, Mr. Milan",Mr,male,30,FALSE,0,0,1,349246,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+608,1,1,"Daniel, Mr. Robert Williams",Mr,male,27,FALSE,0,0,1,113804,30.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+609,1,2,"Laroche, Mrs. Joseph (Juliette Marie Louise Lafargue)",Mrs,female,22,FALSE,1,2,4,SC/Paris 2123,41.58,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+610,1,1,"Shutes, Miss. Elizabeth W",Miss,female,40,FALSE,0,0,1,PC 17582,153.46,FALSE,C125,TRUE,C,S,Southampton
+611,0,3,"Andersson, Mrs. Anders Johan (Alfrida Konstantia Brogren)",Mrs,female,39,FALSE,1,5,7,347082,31.28,FALSE,Unknown,FALSE,Unknown,S,Southampton
+612,0,3,"Jardin, Mr. Jose Neto",Mr,male,26,TRUE,0,0,1,SOTON/O.Q. 3101305,7.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+613,1,3,"Murphy, Miss. Margaret Jane",Miss,female,18,TRUE,1,0,2,367230,15.5,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+614,0,3,"Horgan, Mr. John",Mr,male,26,TRUE,0,0,1,370377,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+615,0,3,"Brocklebank, Mr. William Alfred",Mr,male,35,FALSE,0,0,1,364512,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+616,1,2,"Herman, Miss. Alice",Miss,female,24,FALSE,1,2,4,220845,65,FALSE,Unknown,FALSE,Unknown,S,Southampton
+617,0,3,"Danbom, Mr. Ernst Gilbert",Mr,male,34,FALSE,1,1,3,347080,14.4,FALSE,Unknown,FALSE,Unknown,S,Southampton
+618,0,3,"Lobb, Mrs. William Arthur (Cordelia K Stanlick)",Mrs,female,26,FALSE,1,0,2,A/5. 3336,16.1,FALSE,Unknown,FALSE,Unknown,S,Southampton
+619,1,2,"Becker, Miss. Marion Louise",Miss,female,4,FALSE,2,1,4,230136,39,FALSE,F4,TRUE,F,S,Southampton
+620,0,2,"Gavey, Mr. Lawrence",Mr,male,26,FALSE,0,0,1,31028,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+621,0,3,"Yasbeck, Mr. Antoni",Mr,male,27,FALSE,1,0,2,2659,14.45,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+622,1,1,"Kimball, Mr. Edwin Nelson Jr",Mr,male,42,FALSE,1,0,2,11753,52.55,FALSE,D19,TRUE,D,S,Southampton
+623,1,3,"Nakid, Mr. Sahid",Mr,male,20,FALSE,1,1,3,2653,15.74,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+624,0,3,"Hansen, Mr. Henry Damsgaard",Mr,male,21,FALSE,0,0,1,350029,7.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+625,0,3,"Bowen, Mr. David John ""Dai""",Mr,male,21,FALSE,0,0,1,54636,16.1,FALSE,Unknown,FALSE,Unknown,S,Southampton
+626,0,1,"Sutton, Mr. Frederick",Mr,male,61,FALSE,0,0,1,36963,32.32,FALSE,D50,TRUE,D,S,Southampton
+627,0,2,"Kirkland, Rev. Charles Leonard",Rare,male,57,FALSE,0,0,1,219533,12.35,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+628,1,1,"Longley, Miss. Gretchen Fiske",Miss,female,21,FALSE,0,0,1,13502,77.96,FALSE,D9,TRUE,D,S,Southampton
+629,0,3,"Bostandyeff, Mr. Guentcho",Mr,male,26,FALSE,0,0,1,349224,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+630,0,3,"O'Connell, Mr. Patrick D",Mr,male,26,TRUE,0,0,1,334912,7.73,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+631,1,1,"Barkworth, Mr. Algernon Henry Wilson",Mr,male,80,FALSE,0,0,1,27042,30,FALSE,A23,TRUE,A,S,Southampton
+632,0,3,"Lundahl, Mr. Johan Svensson",Mr,male,51,FALSE,0,0,1,347743,7.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+633,1,1,"Stahelin-Maeglin, Dr. Max",Rare,male,32,FALSE,0,0,1,13214,30.5,FALSE,B50,TRUE,B,C,Cherbourg
+634,0,1,"Parr, Mr. William Henry Marsh",Mr,male,40,TRUE,0,0,1,112052,0,TRUE,Unknown,FALSE,Unknown,S,Southampton
+635,0,3,"Skoog, Miss. Mabel",Miss,female,9,FALSE,3,2,6,347088,27.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+636,1,2,"Davis, Miss. Mary",Miss,female,28,FALSE,0,0,1,237668,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+637,0,3,"Leinonen, Mr. Antti Gustaf",Mr,male,32,FALSE,0,0,1,STON/O 2. 3101292,7.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+638,0,2,"Collyer, Mr. Harvey",Mr,male,31,FALSE,1,1,3,C.A. 31921,26.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+639,0,3,"Panula, Mrs. Juha (Maria Emilia Ojala)",Mrs,female,41,FALSE,0,5,6,3101295,39.69,FALSE,Unknown,FALSE,Unknown,S,Southampton
+640,0,3,"Thorneycroft, Mr. Percival",Mr,male,26,TRUE,1,0,2,376564,16.1,FALSE,Unknown,FALSE,Unknown,S,Southampton
+641,0,3,"Jensen, Mr. Hans Peder",Mr,male,20,FALSE,0,0,1,350050,7.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+642,1,1,"Sagesser, Mlle. Emma",Miss,female,24,FALSE,0,0,1,PC 17477,69.3,FALSE,B35,TRUE,B,C,Cherbourg
+643,0,3,"Skoog, Miss. Margit Elizabeth",Miss,female,2,FALSE,3,2,6,347088,27.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+644,1,3,"Foo, Mr. Choong",Mr,male,26,TRUE,0,0,1,1601,56.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+645,1,3,"Baclini, Miss. Eugenie",Miss,female,0.75,FALSE,2,1,4,2666,19.26,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+646,1,1,"Harper, Mr. Henry Sleeper",Mr,male,48,FALSE,1,0,2,PC 17572,76.73,FALSE,D33,TRUE,D,C,Cherbourg
+647,0,3,"Cor, Mr. Liudevit",Mr,male,19,FALSE,0,0,1,349231,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+648,1,1,"Simonius-Blumer, Col. Oberst Alfons",Rare,male,56,FALSE,0,0,1,13213,35.5,FALSE,A26,TRUE,A,C,Cherbourg
+649,0,3,"Willey, Mr. Edward",Mr,male,26,TRUE,0,0,1,S.O./P.P. 751,7.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+650,1,3,"Stanley, Miss. Amy Zillah Elsie",Miss,female,23,FALSE,0,0,1,CA. 2314,7.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+651,0,3,"Mitkoff, Mr. Mito",Mr,male,26,TRUE,0,0,1,349221,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+652,1,2,"Doling, Miss. Elsie",Miss,female,18,FALSE,0,1,2,231919,23,FALSE,Unknown,FALSE,Unknown,S,Southampton
+653,0,3,"Kalvik, Mr. Johannes Halvorsen",Mr,male,21,FALSE,0,0,1,8475,8.43,FALSE,Unknown,FALSE,Unknown,S,Southampton
+654,1,3,"O'Leary, Miss. Hanora ""Norah""",Miss,female,18,TRUE,0,0,1,330919,7.83,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+655,0,3,"Hegarty, Miss. Hanora ""Nora""",Miss,female,18,FALSE,0,0,1,365226,6.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+656,0,2,"Hickman, Mr. Leonard Mark",Mr,male,24,FALSE,2,0,3,S.O.C. 14879,73.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+657,0,3,"Radeff, Mr. Alexander",Mr,male,26,TRUE,0,0,1,349223,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+658,0,3,"Bourke, Mrs. John (Catherine)",Mrs,female,32,FALSE,1,1,3,364849,15.5,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+659,0,2,"Eitemiller, Mr. George Floyd",Mr,male,23,FALSE,0,0,1,29751,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+660,0,1,"Newell, Mr. Arthur Webster",Mr,male,58,FALSE,0,2,3,35273,113.28,FALSE,D48,TRUE,D,C,Cherbourg
+661,1,1,"Frauenthal, Dr. Henry William",Rare,male,50,FALSE,2,0,3,PC 17611,133.65,FALSE,Unknown,FALSE,Unknown,S,Southampton
+662,0,3,"Badt, Mr. Mohamed",Mr,male,40,FALSE,0,0,1,2623,7.22,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+663,0,1,"Colley, Mr. Edward Pomeroy",Mr,male,47,FALSE,0,0,1,5727,25.59,FALSE,E58,TRUE,E,S,Southampton
+664,0,3,"Coleff, Mr. Peju",Mr,male,36,FALSE,0,0,1,349210,7.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+665,1,3,"Lindqvist, Mr. Eino William",Mr,male,20,FALSE,1,0,2,STON/O 2. 3101285,7.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+666,0,2,"Hickman, Mr. Lewis",Mr,male,32,FALSE,2,0,3,S.O.C. 14879,73.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+667,0,2,"Butler, Mr. Reginald Fenton",Mr,male,25,FALSE,0,0,1,234686,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+668,0,3,"Rommetvedt, Mr. Knud Paust",Mr,male,26,TRUE,0,0,1,312993,7.78,FALSE,Unknown,FALSE,Unknown,S,Southampton
+669,0,3,"Cook, Mr. Jacob",Mr,male,43,FALSE,0,0,1,A/5 3536,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+670,1,1,"Taylor, Mrs. Elmer Zebley (Juliet Cummins Wright)",Mrs,female,40,TRUE,1,0,2,19996,52,FALSE,C126,TRUE,C,S,Southampton
+671,1,2,"Brown, Mrs. Thomas William Solomon (Elizabeth Catherine Ford)",Mrs,female,40,FALSE,1,1,3,29750,39,FALSE,Unknown,FALSE,Unknown,S,Southampton
+672,0,1,"Davidson, Mr. Thornton",Mr,male,31,FALSE,1,0,2,F.C. 12750,52,FALSE,B71,TRUE,B,S,Southampton
+673,0,2,"Mitchell, Mr. Henry Michael",Mr,male,70,FALSE,0,0,1,C.A. 24580,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+674,1,2,"Wilhelms, Mr. Charles",Mr,male,31,FALSE,0,0,1,244270,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+675,0,2,"Watson, Mr. Ennis Hastings",Mr,male,31,TRUE,0,0,1,239856,0,TRUE,Unknown,FALSE,Unknown,S,Southampton
+676,0,3,"Edvardsson, Mr. Gustaf Hjalmar",Mr,male,18,FALSE,0,0,1,349912,7.78,FALSE,Unknown,FALSE,Unknown,S,Southampton
+677,0,3,"Sawyer, Mr. Frederick Charles",Mr,male,24.5,FALSE,0,0,1,342826,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+678,1,3,"Turja, Miss. Anna Sofia",Miss,female,18,FALSE,0,0,1,4138,9.84,FALSE,Unknown,FALSE,Unknown,S,Southampton
+679,0,3,"Goodwin, Mrs. Frederick (Augusta Tyler)",Mrs,female,43,FALSE,1,6,8,CA 2144,46.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+680,1,1,"Cardeza, Mr. Thomas Drake Martinez",Mr,male,36,FALSE,0,1,2,PC 17755,512.33,FALSE,B51 B53 B55,TRUE,B,C,Cherbourg
+681,0,3,"Peters, Miss. Katie",Miss,female,18,TRUE,0,0,1,330935,8.14,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+682,1,1,"Hassab, Mr. Hammad",Mr,male,27,FALSE,0,0,1,PC 17572,76.73,FALSE,D49,TRUE,D,C,Cherbourg
+683,0,3,"Olsvigen, Mr. Thor Anderson",Mr,male,20,FALSE,0,0,1,6563,9.22,FALSE,Unknown,FALSE,Unknown,S,Southampton
+684,0,3,"Goodwin, Mr. Charles Edward",Mr,male,14,FALSE,5,2,8,CA 2144,46.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+685,0,2,"Brown, Mr. Thomas William Solomon",Mr,male,60,FALSE,1,1,3,29750,39,FALSE,Unknown,FALSE,Unknown,S,Southampton
+686,0,2,"Laroche, Mr. Joseph Philippe Lemercier",Mr,male,25,FALSE,1,2,4,SC/Paris 2123,41.58,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+687,0,3,"Panula, Mr. Jaako Arnold",Mr,male,14,FALSE,4,1,6,3101295,39.69,FALSE,Unknown,FALSE,Unknown,S,Southampton
+688,0,3,"Dakic, Mr. Branko",Mr,male,19,FALSE,0,0,1,349228,10.17,FALSE,Unknown,FALSE,Unknown,S,Southampton
+689,0,3,"Fischer, Mr. Eberhard Thelander",Mr,male,18,FALSE,0,0,1,350036,7.8,FALSE,Unknown,FALSE,Unknown,S,Southampton
+690,1,1,"Madill, Miss. Georgette Alexandra",Miss,female,15,FALSE,0,1,2,24160,211.34,FALSE,B5,TRUE,B,S,Southampton
+691,1,1,"Dick, Mr. Albert Adrian",Mr,male,31,FALSE,1,0,2,17474,57,FALSE,B20,TRUE,B,S,Southampton
+692,1,3,"Karun, Miss. Manca",Miss,female,4,FALSE,0,1,2,349256,13.42,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+693,1,3,"Lam, Mr. Ali",Mr,male,26,TRUE,0,0,1,1601,56.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+694,0,3,"Saad, Mr. Khalil",Mr,male,25,FALSE,0,0,1,2672,7.22,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+695,0,1,"Weir, Col. John",Rare,male,60,FALSE,0,0,1,113800,26.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+696,0,2,"Chapman, Mr. Charles Henry",Mr,male,52,FALSE,0,0,1,248731,13.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+697,0,3,"Kelly, Mr. James",Mr,male,44,FALSE,0,0,1,363592,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+698,1,3,"Mullens, Miss. Katherine ""Katie""",Miss,female,18,TRUE,0,0,1,35852,7.73,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+699,0,1,"Thayer, Mr. John Borland",Mr,male,49,FALSE,1,1,3,17421,110.88,FALSE,C68,TRUE,C,C,Cherbourg
+700,0,3,"Humblen, Mr. Adolf Mathias Nicolai Olsen",Mr,male,42,FALSE,0,0,1,348121,7.65,FALSE,F G63,TRUE,F,S,Southampton
+701,1,1,"Astor, Mrs. John Jacob (Madeleine Talmadge Force)",Mrs,female,18,FALSE,1,0,2,PC 17757,227.52,FALSE,C62 C64,TRUE,C,C,Cherbourg
+702,1,1,"Silverthorne, Mr. Spencer Victor",Mr,male,35,FALSE,0,0,1,PC 17475,26.29,FALSE,E24,TRUE,E,S,Southampton
+703,0,3,"Barbara, Miss. Saiide",Miss,female,18,FALSE,0,1,2,2691,14.45,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+704,0,3,"Gallagher, Mr. Martin",Mr,male,25,FALSE,0,0,1,36864,7.74,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+705,0,3,"Hansen, Mr. Henrik Juul",Mr,male,26,FALSE,1,0,2,350025,7.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+706,0,2,"Morley, Mr. Henry Samuel (""Mr Henry Marshall"")",Mr,male,39,FALSE,0,0,1,250655,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+707,1,2,"Kelly, Mrs. Florence ""Fannie""",Mrs,female,45,FALSE,0,0,1,223596,13.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+708,1,1,"Calderhead, Mr. Edward Pennington",Mr,male,42,FALSE,0,0,1,PC 17476,26.29,FALSE,E24,TRUE,E,S,Southampton
+709,1,1,"Cleaver, Miss. Alice",Miss,female,22,FALSE,0,0,1,113781,151.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+710,1,3,"Moubarek, Master. Halim Gonios (""William George"")",Master,male,4,TRUE,1,1,3,2661,15.25,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+711,1,1,"Mayne, Mlle. Berthe Antonine (""Mrs de Villiers"")",Miss,female,24,FALSE,0,0,1,PC 17482,49.5,FALSE,C90,TRUE,C,C,Cherbourg
+712,0,1,"Klaber, Mr. Herman",Mr,male,40,TRUE,0,0,1,113028,26.55,FALSE,C124,TRUE,C,S,Southampton
+713,1,1,"Taylor, Mr. Elmer Zebley",Mr,male,48,FALSE,1,0,2,19996,52,FALSE,C126,TRUE,C,S,Southampton
+714,0,3,"Larsson, Mr. August Viktor",Mr,male,29,FALSE,0,0,1,7545,9.48,FALSE,Unknown,FALSE,Unknown,S,Southampton
+715,0,2,"Greenberg, Mr. Samuel",Mr,male,52,FALSE,0,0,1,250647,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+716,0,3,"Soholt, Mr. Peter Andreas Lauritz Andersen",Mr,male,19,FALSE,0,0,1,348124,7.65,FALSE,F G73,TRUE,F,S,Southampton
+717,1,1,"Endres, Miss. Caroline Louise",Miss,female,38,FALSE,0,0,1,PC 17757,227.52,FALSE,C45,TRUE,C,C,Cherbourg
+718,1,2,"Troutt, Miss. Edwina Celia ""Winnie""",Miss,female,27,FALSE,0,0,1,34218,10.5,FALSE,E101,TRUE,E,S,Southampton
+719,0,3,"McEvoy, Mr. Michael",Mr,male,26,TRUE,0,0,1,36568,15.5,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+720,0,3,"Johnson, Mr. Malkolm Joackim",Mr,male,33,FALSE,0,0,1,347062,7.78,FALSE,Unknown,FALSE,Unknown,S,Southampton
+721,1,2,"Harper, Miss. Annie Jessie ""Nina""",Miss,female,6,FALSE,0,1,2,248727,33,FALSE,Unknown,FALSE,Unknown,S,Southampton
+722,0,3,"Jensen, Mr. Svend Lauritz",Mr,male,17,FALSE,1,0,2,350048,7.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+723,0,2,"Gillespie, Mr. William Henry",Mr,male,34,FALSE,0,0,1,12233,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+724,0,2,"Hodges, Mr. Henry Price",Mr,male,50,FALSE,0,0,1,250643,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+725,1,1,"Chambers, Mr. Norman Campbell",Mr,male,27,FALSE,1,0,2,113806,53.1,FALSE,E8,TRUE,E,S,Southampton
+726,0,3,"Oreskovic, Mr. Luka",Mr,male,20,FALSE,0,0,1,315094,8.66,FALSE,Unknown,FALSE,Unknown,S,Southampton
+727,1,2,"Renouf, Mrs. Peter Henry (Lillian Jefferys)",Mrs,female,30,FALSE,3,0,4,31027,21,FALSE,Unknown,FALSE,Unknown,S,Southampton
+728,1,3,"Mannion, Miss. Margareth",Miss,female,18,TRUE,0,0,1,36866,7.74,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+729,0,2,"Bryhl, Mr. Kurt Arnold Gottfrid",Mr,male,25,FALSE,1,0,2,236853,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+730,0,3,"Ilmakangas, Miss. Pieta Sofia",Miss,female,25,FALSE,1,0,2,STON/O2. 3101271,7.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+731,1,1,"Allen, Miss. Elisabeth Walton",Miss,female,29,FALSE,0,0,1,24160,211.34,FALSE,B5,TRUE,B,S,Southampton
+732,0,3,"Hassan, Mr. Houssein G N",Mr,male,11,FALSE,0,0,1,2699,18.79,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+733,0,2,"Knight, Mr. Robert J",Mr,male,31,TRUE,0,0,1,239855,0,TRUE,Unknown,FALSE,Unknown,S,Southampton
+734,0,2,"Berriman, Mr. William John",Mr,male,23,FALSE,0,0,1,28425,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+735,0,2,"Troupiansky, Mr. Moses Aaron",Mr,male,23,FALSE,0,0,1,233639,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+736,0,3,"Williams, Mr. Leslie",Mr,male,28.5,FALSE,0,0,1,54636,16.1,FALSE,Unknown,FALSE,Unknown,S,Southampton
+737,0,3,"Ford, Mrs. Edward (Margaret Ann Watson)",Mrs,female,48,FALSE,1,3,5,W./C. 6608,34.38,FALSE,Unknown,FALSE,Unknown,S,Southampton
+738,1,1,"Lesurer, Mr. Gustave J",Mr,male,35,FALSE,0,0,1,PC 17755,512.33,FALSE,B101,TRUE,B,C,Cherbourg
+739,0,3,"Ivanoff, Mr. Kanio",Mr,male,26,TRUE,0,0,1,349201,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+740,0,3,"Nankoff, Mr. Minko",Mr,male,26,TRUE,0,0,1,349218,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+741,1,1,"Hawksford, Mr. Walter James",Mr,male,40,TRUE,0,0,1,16988,30,FALSE,D45,TRUE,D,S,Southampton
+742,0,1,"Cavendish, Mr. Tyrell William",Mr,male,36,FALSE,1,0,2,19877,78.85,FALSE,C46,TRUE,C,S,Southampton
+743,1,1,"Ryerson, Miss. Susan Parker ""Suzette""",Miss,female,21,FALSE,2,2,5,PC 17608,262.38,FALSE,B57 B59 B63 B66,TRUE,B,C,Cherbourg
+744,0,3,"McNamee, Mr. Neal",Mr,male,24,FALSE,1,0,2,376566,16.1,FALSE,Unknown,FALSE,Unknown,S,Southampton
+745,1,3,"Stranden, Mr. Juho",Mr,male,31,FALSE,0,0,1,STON/O 2. 3101288,7.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+746,0,1,"Crosby, Capt. Edward Gifford",Rare,male,70,FALSE,1,1,3,WE/P 5735,71,FALSE,B22,TRUE,B,S,Southampton
+747,0,3,"Abbott, Mr. Rossmore Edward",Mr,male,16,FALSE,1,1,3,C.A. 2673,20.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+748,1,2,"Sinkkonen, Miss. Anna",Miss,female,30,FALSE,0,0,1,250648,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+749,0,1,"Marvin, Mr. Daniel Warner",Mr,male,19,FALSE,1,0,2,113773,53.1,FALSE,D30,TRUE,D,S,Southampton
+750,0,3,"Connaghton, Mr. Michael",Mr,male,31,FALSE,0,0,1,335097,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+751,1,2,"Wells, Miss. Joan",Miss,female,4,FALSE,1,1,3,29103,23,FALSE,Unknown,FALSE,Unknown,S,Southampton
+752,1,3,"Moor, Master. Meier",Master,male,6,FALSE,0,1,2,392096,12.48,FALSE,E121,TRUE,E,S,Southampton
+753,0,3,"Vande Velde, Mr. Johannes Joseph",Mr,male,33,FALSE,0,0,1,345780,9.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+754,0,3,"Jonkoff, Mr. Lalio",Mr,male,23,FALSE,0,0,1,349204,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+755,1,2,"Herman, Mrs. Samuel (Jane Laver)",Mrs,female,48,FALSE,1,2,4,220845,65,FALSE,Unknown,FALSE,Unknown,S,Southampton
+756,1,2,"Hamalainen, Master. Viljo",Master,male,0.67,FALSE,1,1,3,250649,14.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+757,0,3,"Carlsson, Mr. August Sigfrid",Mr,male,28,FALSE,0,0,1,350042,7.8,FALSE,Unknown,FALSE,Unknown,S,Southampton
+758,0,2,"Bailey, Mr. Percy Andrew",Mr,male,18,FALSE,0,0,1,29108,11.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+759,0,3,"Theobald, Mr. Thomas Leonard",Mr,male,34,FALSE,0,0,1,363294,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+760,1,1,"Rothes, the Countess. of (Lucy Noel Martha Dyer-Edwards)",Rare,female,33,FALSE,0,0,1,110152,86.5,FALSE,B77,TRUE,B,S,Southampton
+761,0,3,"Garfirth, Mr. John",Mr,male,26,TRUE,0,0,1,358585,14.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+762,0,3,"Nirva, Mr. Iisakki Antino Aijo",Mr,male,41,FALSE,0,0,1,SOTON/O2 3101272,7.12,FALSE,Unknown,FALSE,Unknown,S,Southampton
+763,1,3,"Barah, Mr. Hanna Assi",Mr,male,20,FALSE,0,0,1,2663,7.23,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+764,1,1,"Carter, Mrs. William Ernest (Lucile Polk)",Mrs,female,36,FALSE,1,2,4,113760,120,FALSE,B96 B98,TRUE,B,S,Southampton
+765,0,3,"Eklund, Mr. Hans Linus",Mr,male,16,FALSE,0,0,1,347074,7.78,FALSE,Unknown,FALSE,Unknown,S,Southampton
+766,1,1,"Hogeboom, Mrs. John C (Anna Andrews)",Mrs,female,51,FALSE,1,0,2,13502,77.96,FALSE,D11,TRUE,D,S,Southampton
+767,0,1,"Brewe, Dr. Arthur Jackson",Rare,male,49,TRUE,0,0,1,112379,39.6,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+768,0,3,"Mangan, Miss. Mary",Miss,female,30.5,FALSE,0,0,1,364850,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+769,0,3,"Moran, Mr. Daniel J",Mr,male,26,TRUE,1,0,2,371110,24.15,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+770,0,3,"Gronnestad, Mr. Daniel Danielsen",Mr,male,32,FALSE,0,0,1,8471,8.36,FALSE,Unknown,FALSE,Unknown,S,Southampton
+771,0,3,"Lievens, Mr. Rene Aime",Mr,male,24,FALSE,0,0,1,345781,9.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+772,0,3,"Jensen, Mr. Niels Peder",Mr,male,48,FALSE,0,0,1,350047,7.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+773,0,2,"Mack, Mrs. (Mary)",Mrs,female,57,FALSE,0,0,1,S.O./P.P. 3,10.5,FALSE,E77,TRUE,E,S,Southampton
+774,0,3,"Elias, Mr. Dibo",Mr,male,26,TRUE,0,0,1,2674,7.22,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+775,1,2,"Hocking, Mrs. Elizabeth (Eliza Needs)",Mrs,female,54,FALSE,1,3,5,29105,23,FALSE,Unknown,FALSE,Unknown,S,Southampton
+776,0,3,"Myhrman, Mr. Pehr Fabian Oliver Malkolm",Mr,male,18,FALSE,0,0,1,347078,7.75,FALSE,Unknown,FALSE,Unknown,S,Southampton
+777,0,3,"Tobin, Mr. Roger",Mr,male,26,TRUE,0,0,1,383121,7.75,FALSE,F38,TRUE,F,Q,Queenstown
+778,1,3,"Emanuel, Miss. Virginia Ethel",Miss,female,5,FALSE,0,0,1,364516,12.48,FALSE,Unknown,FALSE,Unknown,S,Southampton
+779,0,3,"Kilgannon, Mr. Thomas J",Mr,male,26,TRUE,0,0,1,36865,7.74,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+780,1,1,"Robert, Mrs. Edward Scott (Elisabeth Walton McMillan)",Mrs,female,43,FALSE,0,1,2,24160,211.34,FALSE,B3,TRUE,B,S,Southampton
+781,1,3,"Ayoub, Miss. Banoura",Miss,female,13,FALSE,0,0,1,2687,7.23,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+782,1,1,"Dick, Mrs. Albert Adrian (Vera Gillespie)",Mrs,female,17,FALSE,1,0,2,17474,57,FALSE,B20,TRUE,B,S,Southampton
+783,0,1,"Long, Mr. Milton Clyde",Mr,male,29,FALSE,0,0,1,113501,30,FALSE,D6,TRUE,D,S,Southampton
+784,0,3,"Johnston, Mr. Andrew G",Mr,male,26,TRUE,1,2,4,W./C. 6607,23.45,FALSE,Unknown,FALSE,Unknown,S,Southampton
+785,0,3,"Ali, Mr. William",Mr,male,25,FALSE,0,0,1,SOTON/O.Q. 3101312,7.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+786,0,3,"Harmer, Mr. Abraham (David Lishin)",Mr,male,25,FALSE,0,0,1,374887,7.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+787,1,3,"Sjoblom, Miss. Anna Sofia",Miss,female,18,FALSE,0,0,1,3101265,7.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+788,0,3,"Rice, Master. George Hugh",Master,male,8,FALSE,4,1,6,382652,29.12,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+789,1,3,"Dean, Master. Bertram Vere",Master,male,1,FALSE,1,2,4,C.A. 2315,20.58,FALSE,Unknown,FALSE,Unknown,S,Southampton
+790,0,1,"Guggenheim, Mr. Benjamin",Mr,male,46,FALSE,0,0,1,PC 17593,79.2,FALSE,B82 B84,TRUE,B,C,Cherbourg
+791,0,3,"Keane, Mr. Andrew ""Andy""",Mr,male,26,TRUE,0,0,1,12460,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+792,0,2,"Gaskell, Mr. Alfred",Mr,male,16,FALSE,0,0,1,239865,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+793,0,3,"Sage, Miss. Stella Anna",Miss,female,18,TRUE,8,2,11,CA. 2343,69.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+794,0,1,"Hoyt, Mr. William Fisher",Mr,male,40,TRUE,0,0,1,PC 17600,30.7,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+795,0,3,"Dantcheff, Mr. Ristiu",Mr,male,25,FALSE,0,0,1,349203,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+796,0,2,"Otter, Mr. Richard",Mr,male,39,FALSE,0,0,1,28213,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+797,1,1,"Leader, Dr. Alice (Farnham)",Rare,female,49,FALSE,0,0,1,17465,25.93,FALSE,D17,TRUE,D,S,Southampton
+798,1,3,"Osman, Mrs. Mara",Mrs,female,31,FALSE,0,0,1,349244,8.68,FALSE,Unknown,FALSE,Unknown,S,Southampton
+799,0,3,"Ibrahim Shawah, Mr. Yousseff",Mr,male,30,FALSE,0,0,1,2685,7.23,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+800,0,3,"Van Impe, Mrs. Jean Baptiste (Rosalie Paula Govaert)",Mrs,female,30,FALSE,1,1,3,345773,24.15,FALSE,Unknown,FALSE,Unknown,S,Southampton
+801,0,2,"Ponesell, Mr. Martin",Mr,male,34,FALSE,0,0,1,250647,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+802,1,2,"Collyer, Mrs. Harvey (Charlotte Annie Tate)",Mrs,female,31,FALSE,1,1,3,C.A. 31921,26.25,FALSE,Unknown,FALSE,Unknown,S,Southampton
+803,1,1,"Carter, Master. William Thornton II",Master,male,11,FALSE,1,2,4,113760,120,FALSE,B96 B98,TRUE,B,S,Southampton
+804,1,3,"Thomas, Master. Assad Alexander",Master,male,0.42,FALSE,0,1,2,2625,8.52,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+805,1,3,"Hedman, Mr. Oskar Arvid",Mr,male,27,FALSE,0,0,1,347089,6.98,FALSE,Unknown,FALSE,Unknown,S,Southampton
+806,0,3,"Johansson, Mr. Karl Johan",Mr,male,31,FALSE,0,0,1,347063,7.78,FALSE,Unknown,FALSE,Unknown,S,Southampton
+807,0,1,"Andrews, Mr. Thomas Jr",Mr,male,39,FALSE,0,0,1,112050,0,TRUE,A36,TRUE,A,S,Southampton
+808,0,3,"Pettersson, Miss. Ellen Natalia",Miss,female,18,FALSE,0,0,1,347087,7.78,FALSE,Unknown,FALSE,Unknown,S,Southampton
+809,0,2,"Meyer, Mr. August",Mr,male,39,FALSE,0,0,1,248723,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+810,1,1,"Chambers, Mrs. Norman Campbell (Bertha Griggs)",Mrs,female,33,FALSE,1,0,2,113806,53.1,FALSE,E8,TRUE,E,S,Southampton
+811,0,3,"Alexander, Mr. William",Mr,male,26,FALSE,0,0,1,3474,7.89,FALSE,Unknown,FALSE,Unknown,S,Southampton
+812,0,3,"Lester, Mr. James",Mr,male,39,FALSE,0,0,1,A/4 48871,24.15,FALSE,Unknown,FALSE,Unknown,S,Southampton
+813,0,2,"Slemen, Mr. Richard James",Mr,male,35,FALSE,0,0,1,28206,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+814,0,3,"Andersson, Miss. Ebba Iris Alfrida",Miss,female,6,FALSE,4,2,7,347082,31.28,FALSE,Unknown,FALSE,Unknown,S,Southampton
+815,0,3,"Tomlin, Mr. Ernest Portage",Mr,male,30.5,FALSE,0,0,1,364499,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+816,0,1,"Fry, Mr. Richard",Mr,male,40,TRUE,0,0,1,112058,0,TRUE,B102,TRUE,B,S,Southampton
+817,0,3,"Heininen, Miss. Wendla Maria",Miss,female,23,FALSE,0,0,1,STON/O2. 3101290,7.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+818,0,2,"Mallet, Mr. Albert",Mr,male,31,FALSE,1,1,3,S.C./PARIS 2079,37,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+819,0,3,"Holm, Mr. John Fredrik Alexander",Mr,male,43,FALSE,0,0,1,C 7075,6.45,FALSE,Unknown,FALSE,Unknown,S,Southampton
+820,0,3,"Skoog, Master. Karl Thorsten",Master,male,10,FALSE,3,2,6,347088,27.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+821,1,1,"Hays, Mrs. Charles Melville (Clara Jennings Gregg)",Mrs,female,52,FALSE,1,1,3,12749,93.5,FALSE,B69,TRUE,B,S,Southampton
+822,1,3,"Lulic, Mr. Nikola",Mr,male,27,FALSE,0,0,1,315098,8.66,FALSE,Unknown,FALSE,Unknown,S,Southampton
+823,0,1,"Reuchlin, Jonkheer. John George",Rare,male,38,FALSE,0,0,1,19972,0,TRUE,Unknown,FALSE,Unknown,S,Southampton
+824,1,3,"Moor, Mrs. (Beila)",Mrs,female,27,FALSE,0,1,2,392096,12.48,FALSE,E121,TRUE,E,S,Southampton
+825,0,3,"Panula, Master. Urho Abraham",Master,male,2,FALSE,4,1,6,3101295,39.69,FALSE,Unknown,FALSE,Unknown,S,Southampton
+826,0,3,"Flynn, Mr. John",Mr,male,26,TRUE,0,0,1,368323,6.95,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+827,0,3,"Lam, Mr. Len",Mr,male,26,TRUE,0,0,1,1601,56.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+828,1,2,"Mallet, Master. Andre",Master,male,1,FALSE,0,2,3,S.C./PARIS 2079,37,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+829,1,3,"McCormack, Mr. Thomas Joseph",Mr,male,26,TRUE,0,0,1,367228,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+830,1,1,"Stone, Mrs. George Nelson (Martha Evelyn)",Mrs,female,62,FALSE,0,0,1,113572,80,FALSE,B28,TRUE,B,S,Southampton
+831,1,3,"Yasbeck, Mrs. Antoni (Selini Alexander)",Mrs,female,15,FALSE,1,0,2,2659,14.45,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+832,1,2,"Richards, Master. George Sibley",Master,male,0.83,FALSE,1,1,3,29106,18.75,FALSE,Unknown,FALSE,Unknown,S,Southampton
+833,0,3,"Saad, Mr. Amin",Mr,male,26,TRUE,0,0,1,2671,7.23,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+834,0,3,"Augustsson, Mr. Albert",Mr,male,23,FALSE,0,0,1,347468,7.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+835,0,3,"Allum, Mr. Owen George",Mr,male,18,FALSE,0,0,1,2223,8.3,FALSE,Unknown,FALSE,Unknown,S,Southampton
+836,1,1,"Compton, Miss. Sara Rebecca",Miss,female,39,FALSE,1,1,3,PC 17756,83.16,FALSE,E49,TRUE,E,C,Cherbourg
+837,0,3,"Pasic, Mr. Jakob",Mr,male,21,FALSE,0,0,1,315097,8.66,FALSE,Unknown,FALSE,Unknown,S,Southampton
+838,0,3,"Sirota, Mr. Maurice",Mr,male,26,TRUE,0,0,1,392092,8.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+839,1,3,"Chip, Mr. Chang",Mr,male,32,FALSE,0,0,1,1601,56.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+840,1,1,"Marechal, Mr. Pierre",Mr,male,40,TRUE,0,0,1,11774,29.7,FALSE,C47,TRUE,C,C,Cherbourg
+841,0,3,"Alhomaki, Mr. Ilmari Rudolf",Mr,male,20,FALSE,0,0,1,SOTON/O2 3101287,7.92,FALSE,Unknown,FALSE,Unknown,S,Southampton
+842,0,2,"Mudd, Mr. Thomas Charles",Mr,male,16,FALSE,0,0,1,S.O./P.P. 3,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+843,1,1,"Serepeca, Miss. Augusta",Miss,female,30,FALSE,0,0,1,113798,31,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+844,0,3,"Lemberopolous, Mr. Peter L",Mr,male,34.5,FALSE,0,0,1,2683,6.44,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+845,0,3,"Culumovic, Mr. Jeso",Mr,male,17,FALSE,0,0,1,315090,8.66,FALSE,Unknown,FALSE,Unknown,S,Southampton
+846,0,3,"Abbing, Mr. Anthony",Mr,male,42,FALSE,0,0,1,C.A. 5547,7.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+847,0,3,"Sage, Mr. Douglas Bullen",Mr,male,26,TRUE,8,2,11,CA. 2343,69.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+848,0,3,"Markoff, Mr. Marin",Mr,male,35,FALSE,0,0,1,349213,7.9,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+849,0,2,"Harper, Rev. John",Rare,male,28,FALSE,0,1,2,248727,33,FALSE,Unknown,FALSE,Unknown,S,Southampton
+850,1,1,"Goldenberg, Mrs. Samuel L (Edwiga Grabowska)",Mrs,female,40,TRUE,1,0,2,17453,89.1,FALSE,C92,TRUE,C,C,Cherbourg
+851,0,3,"Andersson, Master. Sigvard Harald Elias",Master,male,4,FALSE,4,2,7,347082,31.28,FALSE,Unknown,FALSE,Unknown,S,Southampton
+852,0,3,"Svensson, Mr. Johan",Mr,male,74,FALSE,0,0,1,347060,7.78,FALSE,Unknown,FALSE,Unknown,S,Southampton
+853,0,3,"Boulos, Miss. Nourelain",Miss,female,9,FALSE,1,1,3,2678,15.25,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+854,1,1,"Lines, Miss. Mary Conover",Miss,female,16,FALSE,0,1,2,PC 17592,39.4,FALSE,D28,TRUE,D,S,Southampton
+855,0,2,"Carter, Mrs. Ernest Courtenay (Lilian Hughes)",Mrs,female,44,FALSE,1,0,2,244252,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+856,1,3,"Aks, Mrs. Sam (Leah Rosen)",Mrs,female,18,FALSE,0,1,2,392091,9.35,FALSE,Unknown,FALSE,Unknown,S,Southampton
+857,1,1,"Wick, Mrs. George Dennick (Mary Hitchcock)",Mrs,female,45,FALSE,1,1,3,36928,164.87,FALSE,Unknown,FALSE,Unknown,S,Southampton
+858,1,1,"Daly, Mr. Peter Denis",Mr,male,51,FALSE,0,0,1,113055,26.55,FALSE,E17,TRUE,E,S,Southampton
+859,1,3,"Baclini, Mrs. Solomon (Latifa Qurban)",Mrs,female,24,FALSE,0,3,4,2666,19.26,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+860,0,3,"Razi, Mr. Raihed",Mr,male,26,TRUE,0,0,1,2629,7.23,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+861,0,3,"Hansen, Mr. Claus Peter",Mr,male,41,FALSE,2,0,3,350026,14.11,FALSE,Unknown,FALSE,Unknown,S,Southampton
+862,0,2,"Giles, Mr. Frederick Edward",Mr,male,21,FALSE,1,0,2,28134,11.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+863,1,1,"Swift, Mrs. Frederick Joel (Margaret Welles Barron)",Mrs,female,48,FALSE,0,0,1,17466,25.93,FALSE,D17,TRUE,D,S,Southampton
+864,0,3,"Sage, Miss. Dorothy Edith ""Dolly""",Miss,female,18,TRUE,8,2,11,CA. 2343,69.55,FALSE,Unknown,FALSE,Unknown,S,Southampton
+865,0,2,"Gill, Mr. John William",Mr,male,24,FALSE,0,0,1,233866,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+866,1,2,"Bystrom, Mrs. (Karolina)",Mrs,female,42,FALSE,0,0,1,236852,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+867,1,2,"Duran y More, Miss. Asuncion",Miss,female,27,FALSE,1,0,2,SC/PARIS 2149,13.86,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+868,0,1,"Roebling, Mr. Washington Augustus II",Mr,male,31,FALSE,0,0,1,PC 17590,50.5,FALSE,A24,TRUE,A,S,Southampton
+869,0,3,"van Melkebeke, Mr. Philemon",Mr,male,26,TRUE,0,0,1,345777,9.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+870,1,3,"Johnson, Master. Harold Theodor",Master,male,4,FALSE,1,1,3,347742,11.13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+871,0,3,"Balkic, Mr. Cerin",Mr,male,26,FALSE,0,0,1,349248,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+872,1,1,"Beckwith, Mrs. Richard Leonard (Sallie Monypeny)",Mrs,female,47,FALSE,1,1,3,11751,52.55,FALSE,D35,TRUE,D,S,Southampton
+873,0,1,"Carlsson, Mr. Frans Olof",Mr,male,33,FALSE,0,0,1,695,5,FALSE,B51 B53 B55,TRUE,B,S,Southampton
+874,0,3,"Vander Cruyssen, Mr. Victor",Mr,male,47,FALSE,0,0,1,345765,9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+875,1,2,"Abelson, Mrs. Samuel (Hannah Wizosky)",Mrs,female,28,FALSE,1,0,2,P/PP 3381,24,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+876,1,3,"Najib, Miss. Adele Kiamie ""Jane""",Miss,female,15,FALSE,0,0,1,2667,7.22,FALSE,Unknown,FALSE,Unknown,C,Cherbourg
+877,0,3,"Gustafsson, Mr. Alfred Ossian",Mr,male,20,FALSE,0,0,1,7534,9.85,FALSE,Unknown,FALSE,Unknown,S,Southampton
+878,0,3,"Petroff, Mr. Nedelio",Mr,male,19,FALSE,0,0,1,349212,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+879,0,3,"Laleff, Mr. Kristo",Mr,male,26,TRUE,0,0,1,349217,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+880,1,1,"Potter, Mrs. Thomas Jr (Lily Alexenia Wilson)",Mrs,female,56,FALSE,0,1,2,11767,83.16,FALSE,C50,TRUE,C,C,Cherbourg
+881,1,2,"Shelley, Mrs. William (Imanita Parrish Hall)",Mrs,female,25,FALSE,0,1,2,230433,26,FALSE,Unknown,FALSE,Unknown,S,Southampton
+882,0,3,"Markun, Mr. Johann",Mr,male,33,FALSE,0,0,1,349257,7.9,FALSE,Unknown,FALSE,Unknown,S,Southampton
+883,0,3,"Dahlberg, Miss. Gerda Ulrika",Miss,female,22,FALSE,0,0,1,7552,10.52,FALSE,Unknown,FALSE,Unknown,S,Southampton
+884,0,2,"Banfield, Mr. Frederick James",Mr,male,28,FALSE,0,0,1,C.A./SOTON 34068,10.5,FALSE,Unknown,FALSE,Unknown,S,Southampton
+885,0,3,"Sutehall, Mr. Henry Jr",Mr,male,25,FALSE,0,0,1,SOTON/OQ 392076,7.05,FALSE,Unknown,FALSE,Unknown,S,Southampton
+886,0,3,"Rice, Mrs. William (Margaret Norton)",Mrs,female,39,FALSE,0,5,6,382652,29.12,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
+887,0,2,"Montvila, Rev. Juozas",Rare,male,27,FALSE,0,0,1,211536,13,FALSE,Unknown,FALSE,Unknown,S,Southampton
+888,1,1,"Graham, Miss. Margaret Edith",Miss,female,19,FALSE,0,0,1,112053,30,FALSE,B42,TRUE,B,S,Southampton
+889,0,3,"Johnston, Miss. Catherine Helen ""Carrie""",Miss,female,18,TRUE,1,2,4,W./C. 6607,23.45,FALSE,Unknown,FALSE,Unknown,S,Southampton
+890,1,1,"Behr, Mr. Karl Howell",Mr,male,26,FALSE,0,0,1,111369,30,FALSE,C148,TRUE,C,C,Cherbourg
+891,0,3,"Dooley, Mr. Patrick",Mr,male,32,FALSE,0,0,1,370376,7.75,FALSE,Unknown,FALSE,Unknown,Q,Queenstown
